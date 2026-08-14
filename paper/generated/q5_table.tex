@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Temporal-separation sensitivity for models with at least 20 cells
+spanning more than 12 hours.  Early/late halves define cross-window pairs;
+within-window persistence averages the two within-half pair statistics.  Ratio
+intervals use 2,000 whole-family resamples over the reported clusters.}
+\label{tab:q5-temporal}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Cells & Clusters & Cross-window $\widehat\rho$ & Within-window $\widehat\rho$ & Ratio [95\% CI] \\
+\midrule
+o1                 & 151 & 67 & .566 & .505 & 1.120 [.945,1.425] \\
+o3                 & 136 & 58 & .586 & .586 & 1.000 [.720,1.327] \\
+GPT-5              & 140 & 62 & .631 & .693 &  .911 [.741,1.098] \\
+Claude 4 Opus      &  82 & 25 & .622 & .585 & 1.064 [.988,1.198] \\
+Claude Opus 4.6    & 156 & 68 & .742 & .721 & 1.028 [.980,1.077] \\
+GPT-5.1 Codex Max  &  29 & 13 & .472 & .575 &  .821 [.622,1.000] \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,32 @@
+\begin{table}[t]
+\centering
+\caption{Cross-model prediction of unseen target-model attempts.  $\Delta_X$
+is the log-score gain of the zero-target-attempt, exact-version cross-model predictor over
+homogeneous Weibull.  $\Delta_{B-O}$ and $\Delta_{B-X}$ compare the combined
+own-plus-cross predictor with own-only and cross-only empirical Bayes.
+Brackets are paired 95\% task-family cluster intervals from 2,000 resamples.}
+\label{tab:q3b-crossmodel}
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{lrrr}
+\toprule
+Model & $\Delta_X$ [95\% CI] & $\Delta_{B-O}$ [95\% CI] & $\Delta_{B-X}$ [95\% CI] \\
+\midrule
+GPT-4 (1106) & .102 [.055,.158] & .007 [-.010,.023] & .037 [.012,.065] \\
+GPT-4 Turbo & .108 [.041,.173] & .011 [-.014,.034] & .018 [.001,.037] \\
+Claude 3 Opus & .137 [.074,.206] & .028 [.000,.054] & .006 [-.007,.019] \\
+Claude 3.5 (Jun.) & .185 [.111,.253] & .039 [.020,.056] & .042 [.013,.090] \\
+Claude 3.5 (Oct.) & .207 [.122,.286] & .030 [.009,.053] & .050 [.023,.083] \\
+o1 & .128 [.084,.174] & .020 [.001,.039] & .061 [.033,.095] \\
+Claude 3.7 Sonnet & .195 [.105,.288] & .021 [.003,.039] & .078 [.035,.123] \\
+o3 & .177 [.109,.258] & .020 [.001,.040] & .033 [.004,.076] \\
+GPT-5 & .176 [.088,.267] & .005 [-.024,.028] & .058 [.024,.103] \\
+Claude 4 Opus & .200 [.135,.273] & .023 [.008,.038] & .054 [.017,.095] \\
+Claude 4.1 Opus & .167 [.095,.249] & .024 [.006,.042] & .088 [.046,.138] \\
+Claude Opus 4.5 & .249 [.175,.338] & .003 [-.011,.016] & .052 [.011,.097] \\
+Gemini 3 Pro & .154 [.079,.228] & .008 [-.019,.027] & .056 [.018,.106] \\
+Claude Opus 4.6 & .221 [.145,.315] & -.002 [-.011,.007] & .054 [.029,.081] \\
+GPT-5.1 Codex Max & .206 [.128,.300] & .016 [.005,.027] & .038 [.014,.069] \\
+\bottomrule
+\end{tabular}
+\end{table}

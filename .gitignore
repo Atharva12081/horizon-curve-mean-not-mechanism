@@ -1,0 +1,24 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.blg
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Stray build output directories
+tmp/
+output/
+build/
+dist/
+
+# OS
+.DS_Store

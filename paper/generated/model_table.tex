@@ -1,0 +1,40 @@
+\begin{table}[t]
+\centering
+\caption{Flexible-mean persistence by model.  $\widehat\rho$ uses the primary
+leave-one-task-out isotonic mean.  Brackets are percentile 95\% intervals from
+2,000 task-family cluster resamples with cross-fitted nuisance predictions
+fixed.  ``Bands'' gives significant/retained mean-free permutation bands at
+$p<0.01$; bands with fewer than five outcomes of either class are excluded.}
+\label{tab:q0-persistence}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Model & Cells & Clusters & $\widehat\rho$ [95\% CI] & Bands \\
+\midrule
+GPT-4 (1106)       & 147 & 65 & .568 [.432, .729] & 4/4 \\
+GPT-4 Turbo        & 147 & 65 & .668 [.379, .943] & 3/4 \\
+Claude 3 Opus      & 140 & 61 & .518 [.347, .715] & 4/4 \\
+Claude 3.5 (Jun.)  & 139 & 60 & .655 [.528, .784] & 5/5 \\
+Claude 3.5 (Oct.)  & 140 & 60 & .645 [.481, .806] & 5/5 \\
+o1                 & 157 & 69 & .550 [.387, .737] & 6/6 \\
+Claude 3.7 Sonnet  & 152 & 66 & .763 [.432, 1.198] & 6/6 \\
+o3                 & 155 & 68 & .696 [.386, 1.103] & 5/5 \\
+GPT-5              & 157 & 69 & .778 [.578, 1.019] & 3/3 \\
+Claude 4 Opus      & 157 & 69 & .648 [.406, .912] & 6/6 \\
+Claude 4.1 Opus    & 156 & 68 & .727 [.461, 1.027] & 6/6 \\
+Claude Opus 4.5    & 157 & 69 & .986 [.711, 1.343] & 5/5 \\
+Gemini 3 Pro       & 157 & 69 & .728 [.462, 1.077] & 3/4 \\
+Claude Opus 4.6    & 157 & 69 & .865 [.627, 1.171] & 5/5 \\
+GPT-5.1 Codex Max  & 157 & 69 & .790 [.581, 1.043] & 4/4 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\begin{minipage}{0.94\linewidth}
+\footnotesize The moment estimator is intentionally unconstrained, so sampling
+intervals may extend above one.  This is a finite-sample diagnostic, not a claim
+that a population intraclass correlation exceeds one.  Every lower endpoint is
+strictly positive.
+\end{minipage}
+\end{table}

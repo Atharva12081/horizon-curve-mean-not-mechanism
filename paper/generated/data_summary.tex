@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{Evaluation-run inventory.  HCAST is the primary repeated-task sample;
+the other sources are sensitivity samples and are not treated as independent
+replications.  Counts describe the immutable local release before the
+$n_i\geq4$ cell restriction.}
+\label{tab:data-inventory}
+\small
+\begin{tabular}{lrl}
+\toprule
+Source & Non-human runs & Role in this study \\
+\midrule
+HCAST   & 14,709 & Primary estimation and prediction \\
+SWAA    &  8,052 & Scoring/scaffold sensitivity \\
+RE-Bench&    474 & Continuous-score sensitivity \\
+\midrule
+Total   & 23,235 & 20 models, 228 tasks, 79 task families \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\begin{minipage}{0.94\linewidth}
+\footnotesize The 15 focal models contribute 139--157 retained HCAST cells
+each (556--956 runs) under the four-attempt minimum.  Depending on model, these
+cells map to 60--69 task-family clusters.  The two raw snapshots and their
+SHA-256 digests are recorded in the reproduction package.
+\end{minipage}
+\end{table}

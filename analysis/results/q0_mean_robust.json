@@ -1,0 +1,3083 @@
+{
+  "gpt_4_1106_inspect": {
+    "n_cells": 147,
+    "n_families": 65,
+    "rho": {
+      "logistic": 0.6010491232784121,
+      "isotonic": 0.5675337945665789,
+      "spline": 0.5655763209271569
+    },
+    "alpha": {
+      "logistic": 0.40285091134053347,
+      "isotonic": 0.4196437209022401,
+      "spline": 0.42543544152064433
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.41956366088319597,
+          0.8062314266035674
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9017291886832731
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.43249589924155274,
+          0.7292950454615265
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8971296285164639
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.41580523004208264,
+          0.7461828763186582
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9123144373463056
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 5,
+      "penalty": 0.1,
+      "cv_logloss": 0.4250511344132877
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 20,
+          "attempts": 60,
+          "dispersion": 42.00000000000001,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 20,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 19,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 37,
+          "attempts": 76,
+          "dispersion": 46.97990297990299,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 37,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 18,
+          "xmin": 3.679198570566922,
+          "xmax": 4.643856189774724,
+          "successes": 22,
+          "attempts": 72,
+          "dispersion": 46.08,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 22,
+          "informative": true
+        },
+        {
+          "band": 4,
+          "cells": 20,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 21,
+          "attempts": 80,
+          "dispersion": 47.71589991928975,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 21,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 17,
+          "xmin": 7.491853096329675,
+          "xmax": 8.491853096329674,
+          "successes": 0,
+          "attempts": 68,
+          "dispersion": 0.0,
+          "p": 1.0,
+          "minority_outcomes": 0,
+          "informative": false
+        },
+        {
+          "band": 6,
+          "cells": 21,
+          "xmin": 8.6124483410082,
+          "xmax": 9.491853096329674,
+          "successes": 0,
+          "attempts": 84,
+          "dispersion": 0.0,
+          "p": 1.0,
+          "minority_outcomes": 0,
+          "informative": false
+        }
+      ],
+      "fisher_stat": 73.68352293581212,
+      "combined_p": 9.047194995223423e-13,
+      "significant_bands": 4,
+      "retained_bands": 4
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 15,
+          "observed": 0.38333333333333336,
+          "fitted": 0.42153741496598646,
+          "error": -0.0382040816326531
+        },
+        {
+          "decile": 2,
+          "cells": 15,
+          "observed": 0.36666666666666664,
+          "fitted": 0.4210884353741498,
+          "error": -0.054421768707483165
+        },
+        {
+          "decile": 3,
+          "cells": 15,
+          "observed": 0.38333333333333336,
+          "fitted": 0.42074829931972785,
+          "error": -0.03741496598639449
+        },
+        {
+          "decile": 4,
+          "cells": 15,
+          "observed": 0.4666666666666667,
+          "fitted": 0.3037326942398586,
+          "error": 0.16293397242680807
+        },
+        {
+          "decile": 5,
+          "cells": 15,
+          "observed": 0.16666666666666666,
+          "fitted": 0.23373152337858222,
+          "error": -0.06706485671191556
+        },
+        {
+          "decile": 6,
+          "cells": 15,
+          "observed": 0.23333333333333334,
+          "fitted": 0.16460868284302613,
+          "error": 0.06872465049030721
+        },
+        {
+          "decile": 7,
+          "cells": 15,
+          "observed": 0.016666666666666666,
+          "fitted": 0.004419415017126149,
+          "error": 0.012247251649540518
+        },
+        {
+          "decile": 8,
+          "cells": 14,
+          "observed": 0.0,
+          "fitted": 1e-05,
+          "error": -1e-05
+        },
+        {
+          "decile": 9,
+          "cells": 14,
+          "observed": 0.0,
+          "fitted": 1e-05,
+          "error": -1e-05
+        },
+        {
+          "decile": 10,
+          "cells": 14,
+          "observed": 0.0,
+          "fitted": 1e-05,
+          "error": -1e-05
+        }
+      ],
+      "rms": 0.06460604296577832
+    }
+  },
+  "gpt_4_turbo_inspect": {
+    "n_cells": 147,
+    "n_families": 65,
+    "rho": {
+      "logistic": 0.5952245315935362,
+      "isotonic": 0.6681971782179279,
+      "spline": 0.5931142399433904
+    },
+    "alpha": {
+      "logistic": 0.38556970992466405,
+      "isotonic": 0.4234034241165499,
+      "spline": 0.3912057399004718
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.3285733784039992,
+          0.8580044821758896
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8972698175539251
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.3793480066718812,
+          0.9434712351374547
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9454300344619155
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.3478047089001897,
+          0.833423721213242
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8917840334692548
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 5,
+      "penalty": 0.1,
+      "cv_logloss": 0.36896234718483994
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 19,
+          "xmin": 2.177917792195843,
+          "xmax": 3.1710466614406383,
+          "successes": 25,
+          "attempts": 76,
+          "dispersion": 54.481568627450976,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 25,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 22,
+          "xmin": 3.226662655661173,
+          "xmax": 4.206018004020896,
+          "successes": 24,
+          "attempts": 88,
+          "dispersion": 55.229166666666664,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 24,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 17,
+          "xmin": 4.387086770015909,
+          "xmax": 5.345183447187665,
+          "successes": 5,
+          "attempts": 68,
+          "dispersion": 12.952380952380953,
+          "p": 0.9028097190280971,
+          "minority_outcomes": 5,
+          "informative": true
+        },
+        {
+          "band": 4,
+          "cells": 17,
+          "xmin": 5.450419473397784,
+          "xmax": 6.448008899633212,
+          "successes": 10,
+          "attempts": 68,
+          "dispersion": 48.068965517241374,
+          "p": 0.00019998000199980003,
+          "minority_outcomes": 10,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 19,
+          "xmin": 7.491853096329675,
+          "xmax": 8.491853096329674,
+          "successes": 0,
+          "attempts": 76,
+          "dispersion": 0.0,
+          "p": 1.0,
+          "minority_outcomes": 0,
+          "informative": false
+        },
+        {
+          "band": 6,
+          "cells": 20,
+          "xmin": 8.6124483410082,
+          "xmax": 9.491853096329674,
+          "successes": 0,
+          "attempts": 80,
+          "dispersion": 0.0,
+          "p": 1.0,
+          "minority_outcomes": 0,
+          "informative": false
+        }
+      ],
+      "fisher_stat": 54.080834778077275,
+      "combined_p": 6.658727723265504e-09,
+      "significant_bands": 3,
+      "retained_bands": 4
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 15,
+          "observed": 0.5,
+          "fitted": 0.5492693056487795,
+          "error": -0.049269305648779516
+        },
+        {
+          "decile": 2,
+          "cells": 15,
+          "observed": 0.36666666666666664,
+          "fitted": 0.3463930636753313,
+          "error": 0.02027360299133535
+        },
+        {
+          "decile": 3,
+          "cells": 15,
+          "observed": 0.26666666666666666,
+          "fitted": 0.3236752136752136,
+          "error": -0.05700854700854696
+        },
+        {
+          "decile": 4,
+          "cells": 15,
+          "observed": 0.25,
+          "fitted": 0.20874375587870544,
+          "error": 0.041256244121294555
+        },
+        {
+          "decile": 5,
+          "cells": 15,
+          "observed": 0.1,
+          "fitted": 0.15208333333333332,
+          "error": -0.052083333333333315
+        },
+        {
+          "decile": 6,
+          "cells": 15,
+          "observed": 0.15,
+          "fitted": 0.09200619084919794,
+          "error": 0.05799380915080206
+        },
+        {
+          "decile": 7,
+          "cells": 15,
+          "observed": 0.05,
+          "fitted": 0.015061245041629779,
+          "error": 0.034938754958370226
+        },
+        {
+          "decile": 8,
+          "cells": 14,
+          "observed": 0.0,
+          "fitted": 1e-05,
+          "error": -1e-05
+        },
+        {
+          "decile": 9,
+          "cells": 14,
+          "observed": 0.0,
+          "fitted": 1e-05,
+          "error": -1e-05
+        },
+        {
+          "decile": 10,
+          "cells": 14,
+          "observed": 0.0,
+          "fitted": 1e-05,
+          "error": -1e-05
+        }
+      ],
+      "rms": 0.03884225531216809
+    }
+  },
+  "claude_3_opus_inspect": {
+    "n_cells": 140,
+    "n_families": 61,
+    "rho": {
+      "logistic": 0.5256431338215258,
+      "isotonic": 0.5181706276516419,
+      "spline": 0.4884104375814447
+    },
+    "alpha": {
+      "logistic": 0.4555606123990658,
+      "isotonic": 0.5130151743896443,
+      "spline": 0.4686606851853891
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.325130188289556,
+          0.765731431608937
+        ],
+        "alpha_ci": [
+          0.007112883627137182,
+          0.9661085915185833
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.3474194499488306,
+          0.7145433423315805
+        ],
+        "alpha_ci": [
+          0.011532999461493667,
+          1.0
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.3154714078464061,
+          0.688883686596132
+        ],
+        "alpha_ci": [
+          0.010371083636585563,
+          0.9499570354235052
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 5,
+      "penalty": 1.0,
+      "cv_logloss": 0.4508184354076211
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 20,
+          "attempts": 60,
+          "dispersion": 39.75000000000001,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 20,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 32,
+          "attempts": 80,
+          "dispersion": 50.83333333333333,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 32,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 27,
+          "attempts": 76,
+          "dispersion": 44.34769463340893,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 27,
+          "informative": true
+        },
+        {
+          "band": 4,
+          "cells": 19,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 25,
+          "attempts": 76,
+          "dispersion": 43.15607843137254,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 25,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 16,
+          "xmin": 7.491853096329675,
+          "xmax": 8.491853096329674,
+          "successes": 2,
+          "attempts": 66,
+          "dispersion": 31.96875,
+          "p": 0.039196080391960805,
+          "minority_outcomes": 2,
+          "informative": false
+        },
+        {
+          "band": 6,
+          "cells": 15,
+          "xmin": 8.6124483410082,
+          "xmax": 9.491853096329674,
+          "successes": 0,
+          "attempts": 67,
+          "dispersion": 0.0,
+          "p": 1.0,
+          "minority_outcomes": 0,
+          "informative": false
+        }
+      ],
+      "fisher_stat": 73.68352293581212,
+      "combined_p": 9.047194995223423e-13,
+      "significant_bands": 4,
+      "retained_bands": 4
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 14,
+          "observed": 0.32142857142857145,
+          "fitted": 0.4253041601255888,
+          "error": -0.10387558869701735
+        },
+        {
+          "decile": 2,
+          "cells": 14,
+          "observed": 0.35714285714285715,
+          "fitted": 0.39608702108702104,
+          "error": -0.03894416394416389
+        },
+        {
+          "decile": 3,
+          "cells": 14,
+          "observed": 0.375,
+          "fitted": 0.3946020196020196,
+          "error": -0.019602019602019627
+        },
+        {
+          "decile": 4,
+          "cells": 14,
+          "observed": 0.48214285714285715,
+          "fitted": 0.37224073722243217,
+          "error": 0.10990211992042498
+        },
+        {
+          "decile": 5,
+          "cells": 14,
+          "observed": 0.19642857142857142,
+          "fitted": 0.3038095238095238,
+          "error": -0.10738095238095238
+        },
+        {
+          "decile": 6,
+          "cells": 14,
+          "observed": 0.42857142857142855,
+          "fitted": 0.27086831739282385,
+          "error": 0.1577031111786047
+        },
+        {
+          "decile": 7,
+          "cells": 14,
+          "observed": 0.07142857142857142,
+          "fitted": 0.08249872424375186,
+          "error": -0.011070152815180437
+        },
+        {
+          "decile": 8,
+          "cells": 14,
+          "observed": 0.0,
+          "fitted": 0.032369299221357055,
+          "error": -0.032369299221357055
+        },
+        {
+          "decile": 9,
+          "cells": 14,
+          "observed": 0.034482758620689655,
+          "fitted": 0.0015610835524800463,
+          "error": 0.03292167506820961
+        },
+        {
+          "decile": 10,
+          "cells": 14,
+          "observed": 0.0,
+          "fitted": 1.0000000000000003e-05,
+          "error": -1.0000000000000003e-05
+        }
+      ],
+      "rms": 0.0796395616401327
+    }
+  },
+  "claude_3_5_sonnet_20240620_inspect": {
+    "n_cells": 139,
+    "n_families": 60,
+    "rho": {
+      "logistic": 0.6260034399157008,
+      "isotonic": 0.6551470395146561,
+      "spline": 0.6141091264190973
+    },
+    "alpha": {
+      "logistic": 0.37647344476434047,
+      "isotonic": 0.40555493982114665,
+      "spline": 0.38265531125815067
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.49005086591338204,
+          0.7493238607388156
+        ],
+        "alpha_ci": [
+          0.0,
+          0.860492106526171
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.5280813033201097,
+          0.78435360931563
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9064025998224451
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.4934732385246307,
+          0.7245993113898821
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8567673029252861
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 8,
+      "penalty": 10.0,
+      "cv_logloss": 0.5604535425845966
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 24,
+          "attempts": 60,
+          "dispersion": 47.49999999999999,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 24,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 38,
+          "attempts": 80,
+          "dispersion": 61.954887218045116,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 38,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 45,
+          "attempts": 76,
+          "dispersion": 45.98136200716846,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 31,
+          "informative": true
+        },
+        {
+          "band": 4,
+          "cells": 18,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 29,
+          "attempts": 72,
+          "dispersion": 56.41058540497193,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 29,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 25,
+          "xmin": 7.906890595608519,
+          "xmax": 8.906890595608518,
+          "successes": 5,
+          "attempts": 100,
+          "dispersion": 52.63157894736842,
+          "p": 0.005599440055994401,
+          "minority_outcomes": 5,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 84.05370028829485,
+      "combined_p": 8.019877329073725e-14,
+      "significant_bands": 5,
+      "retained_bands": 5
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 14,
+          "observed": 0.625,
+          "fitted": 0.6602061279057078,
+          "error": -0.03520612790570776
+        },
+        {
+          "decile": 2,
+          "cells": 14,
+          "observed": 0.42857142857142855,
+          "fitted": 0.512927820957627,
+          "error": -0.08435639238619846
+        },
+        {
+          "decile": 3,
+          "cells": 14,
+          "observed": 0.39285714285714285,
+          "fitted": 0.48143225602695017,
+          "error": -0.08857511316980732
+        },
+        {
+          "decile": 4,
+          "cells": 14,
+          "observed": 0.625,
+          "fitted": 0.477135751131698,
+          "error": 0.14786424886830202
+        },
+        {
+          "decile": 5,
+          "cells": 14,
+          "observed": 0.4107142857142857,
+          "fitted": 0.47897429052682244,
+          "error": -0.06826000481253675
+        },
+        {
+          "decile": 6,
+          "cells": 14,
+          "observed": 0.5,
+          "fitted": 0.37575208611846794,
+          "error": 0.12424791388153206
+        },
+        {
+          "decile": 7,
+          "cells": 14,
+          "observed": 0.21428571428571427,
+          "fitted": 0.20731961437528326,
+          "error": 0.006966099910431012
+        },
+        {
+          "decile": 8,
+          "cells": 14,
+          "observed": 0.07142857142857142,
+          "fitted": 0.06135531135531136,
+          "error": 0.010073260073260065
+        },
+        {
+          "decile": 9,
+          "cells": 14,
+          "observed": 0.017857142857142856,
+          "fitted": 0.03512579646541826,
+          "error": -0.017268653608275404
+        },
+        {
+          "decile": 10,
+          "cells": 13,
+          "observed": 0.038461538461538464,
+          "fitted": 0.018554611358514064,
+          "error": 0.0199069271030244
+        }
+      ],
+      "rms": 0.07681557183701243
+    }
+  },
+  "claude_3_5_sonnet_20241022_inspect": {
+    "n_cells": 140,
+    "n_families": 60,
+    "rho": {
+      "logistic": 0.6268829275918605,
+      "isotonic": 0.6447648234380489,
+      "spline": 0.609962018724117
+    },
+    "alpha": {
+      "logistic": 0.3807923378648539,
+      "isotonic": 0.4383885255942221,
+      "spline": 0.38816508461357363
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.4680860642808823,
+          0.7917520365702007
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8542886909635802
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.4814741596667837,
+          0.8056603567619545
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9358912999693949
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.4648810550721857,
+          0.7512630943759036
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8483416351521623
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 8,
+      "penalty": 10.0,
+      "cv_logloss": 0.565161763563799
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 25,
+          "attempts": 60,
+          "dispersion": 46.62857142857144,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 25,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 49,
+          "attempts": 80,
+          "dispersion": 49.45358788676761,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 31,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 17,
+          "xmin": 3.679198570566922,
+          "xmax": 4.643856189774724,
+          "successes": 49,
+          "attempts": 68,
+          "dispersion": 41.92481203007519,
+          "p": 0.00019998000199980003,
+          "minority_outcomes": 19,
+          "informative": true
+        },
+        {
+          "band": 4,
+          "cells": 19,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 44,
+          "attempts": 76,
+          "dispersion": 65.74431818181817,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 32,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 22,
+          "xmin": 7.906890595608519,
+          "xmax": 8.906890595608518,
+          "successes": 10,
+          "attempts": 88,
+          "dispersion": 43.323076923076904,
+          "p": 0.0046995300469953,
+          "minority_outcomes": 10,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 83.01781410522514,
+      "combined_p": 1.2826410907927463e-13,
+      "significant_bands": 5,
+      "retained_bands": 5
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 14,
+          "observed": 0.7142857142857143,
+          "fitted": 0.755168792218485,
+          "error": -0.040883077932770684
+        },
+        {
+          "decile": 2,
+          "cells": 14,
+          "observed": 0.44642857142857145,
+          "fitted": 0.6218478770818673,
+          "error": -0.17541930565329583
+        },
+        {
+          "decile": 3,
+          "cells": 14,
+          "observed": 0.6071428571428571,
+          "fitted": 0.6145320197044334,
+          "error": -0.00738916256157629
+        },
+        {
+          "decile": 4,
+          "cells": 14,
+          "observed": 0.6785714285714286,
+          "fitted": 0.6133004926108373,
+          "error": 0.0652709359605913
+        },
+        {
+          "decile": 5,
+          "cells": 14,
+          "observed": 0.6785714285714286,
+          "fitted": 0.6133004926108373,
+          "error": 0.0652709359605913
+        },
+        {
+          "decile": 6,
+          "cells": 14,
+          "observed": 0.5,
+          "fitted": 0.4786751110940458,
+          "error": 0.021324888905954187
+        },
+        {
+          "decile": 7,
+          "cells": 14,
+          "observed": 0.25,
+          "fitted": 0.21657369858986747,
+          "error": 0.03342630141013253
+        },
+        {
+          "decile": 8,
+          "cells": 14,
+          "observed": 0.125,
+          "fitted": 0.11083352259822847,
+          "error": 0.01416647740177153
+        },
+        {
+          "decile": 9,
+          "cells": 14,
+          "observed": 0.05357142857142857,
+          "fitted": 0.09136171665851366,
+          "error": -0.03779028808708509
+        },
+        {
+          "decile": 10,
+          "cells": 14,
+          "observed": 0.08928571428571429,
+          "fitted": 0.036914358992139074,
+          "error": 0.052371355293575214
+        }
+      ],
+      "rms": 0.06852895086503516
+    }
+  },
+  "o1_inspect": {
+    "n_cells": 157,
+    "n_families": 69,
+    "rho": {
+      "logistic": 0.554028148243158,
+      "isotonic": 0.5497366844529062,
+      "spline": 0.5382035660803782
+    },
+    "alpha": {
+      "logistic": 0.44069225615217283,
+      "isotonic": 0.5301148823880265,
+      "spline": 0.48815297259993196
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.4110399693491529,
+          0.699178541616232
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9803920857068363
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.38690230192519176,
+          0.7374970327888375
+        ],
+        "alpha_ci": [
+          0.002424448630827548,
+          1.0
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.3932256274226131,
+          0.715794124457833
+        ],
+        "alpha_ci": [
+          0.0028469033346593983,
+          0.9838235240290575
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 7,
+      "penalty": 0.01,
+      "cv_logloss": 0.4959657423574743
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 38,
+          "attempts": 60,
+          "dispersion": 27.703349282296656,
+          "p": 0.007699230076992301,
+          "minority_outcomes": 22,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 62,
+          "attempts": 80,
+          "dispersion": 62.7956989247312,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 18,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 57,
+          "attempts": 76,
+          "dispersion": 56.0,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 19,
+          "informative": true
+        },
+        {
+          "band": 4,
+          "cells": 20,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 63,
+          "attempts": 80,
+          "dispersion": 51.615312791783374,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 17,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 16,
+          "xmin": 7.421324301176631,
+          "xmax": 8.319590840063517,
+          "successes": 7,
+          "attempts": 64,
+          "dispersion": 30.63659147869674,
+          "p": 0.008899110088991101,
+          "minority_outcomes": 7,
+          "informative": true
+        },
+        {
+          "band": 6,
+          "cells": 28,
+          "xmin": 8.43303037143266,
+          "xmax": 9.377210530388552,
+          "successes": 14,
+          "attempts": 112,
+          "dispersion": 70.85714285714285,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 14,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 92.86040082054653,
+      "combined_p": 1.3763374366684641e-14,
+      "significant_bands": 6,
+      "retained_bands": 6
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 16,
+          "observed": 0.890625,
+          "fitted": 0.8896496656300716,
+          "error": 0.0009753343699283601
+        },
+        {
+          "decile": 2,
+          "cells": 16,
+          "observed": 0.6875,
+          "fitted": 0.7886088321342689,
+          "error": -0.10110883213426891
+        },
+        {
+          "decile": 3,
+          "cells": 16,
+          "observed": 0.71875,
+          "fitted": 0.7596119599906928,
+          "error": -0.04086195999069275
+        },
+        {
+          "decile": 4,
+          "cells": 16,
+          "observed": 0.796875,
+          "fitted": 0.7434027777777779,
+          "error": 0.05347222222222214
+        },
+        {
+          "decile": 5,
+          "cells": 16,
+          "observed": 0.78125,
+          "fitted": 0.74375,
+          "error": 0.03749999999999998
+        },
+        {
+          "decile": 6,
+          "cells": 16,
+          "observed": 0.578125,
+          "fitted": 0.6099054473046,
+          "error": -0.031780447304599946
+        },
+        {
+          "decile": 7,
+          "cells": 16,
+          "observed": 0.21875,
+          "fitted": 0.19181152036565657,
+          "error": 0.026938479634343426
+        },
+        {
+          "decile": 8,
+          "cells": 15,
+          "observed": 0.15,
+          "fitted": 0.11244704570791526,
+          "error": 0.03755295429208473
+        },
+        {
+          "decile": 9,
+          "cells": 15,
+          "observed": 0.1,
+          "fitted": 0.10939378826106515,
+          "error": -0.009393788261065142
+        },
+        {
+          "decile": 10,
+          "cells": 15,
+          "observed": 0.05,
+          "fitted": 0.02335814830593725,
+          "error": 0.026641851694062753
+        }
+      ],
+      "rms": 0.0448364917761064
+    }
+  },
+  "claude_3_7_sonnet_inspect": {
+    "n_cells": 152,
+    "n_families": 66,
+    "rho": {
+      "logistic": 0.6937910183503331,
+      "isotonic": 0.7629377275001834,
+      "spline": 0.6951008690980292
+    },
+    "alpha": {
+      "logistic": 0.29720419476170534,
+      "isotonic": 0.34072383689905616,
+      "spline": 0.3097333644784612
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.41846269236599615,
+          1.0409172770474038
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8312607118274253
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.4321109145517249,
+          1.1983931484738826
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9550233286224148
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.4172489129294924,
+          1.0516210900010345
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8519433456618114
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 8,
+      "penalty": 10.0,
+      "cv_logloss": 0.5137148251212197
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 50,
+          "attempts": 60,
+          "dispersion": 49.2,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 10,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 61,
+          "attempts": 80,
+          "dispersion": 70.3364969801553,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 19,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 65,
+          "attempts": 76,
+          "dispersion": 41.667132867132864,
+          "p": 0.0008999100089991,
+          "minority_outcomes": 11,
+          "informative": true
+        },
+        {
+          "band": 4,
+          "cells": 19,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 61,
+          "attempts": 76,
+          "dispersion": 55.4841530054645,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 15,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 18,
+          "xmin": 7.491853096329675,
+          "xmax": 8.491853096329674,
+          "successes": 19,
+          "attempts": 74,
+          "dispersion": 62.209569377990434,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 19,
+          "informative": true
+        },
+        {
+          "band": 6,
+          "cells": 23,
+          "xmin": 8.6124483410082,
+          "xmax": 9.491853096329674,
+          "successes": 11,
+          "attempts": 94,
+          "dispersion": 49.642570281124506,
+          "p": 0.0005999400059994001,
+          "minority_outcomes": 11,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 102.54731631058962,
+      "combined_p": 1.762041373126374e-16,
+      "significant_bands": 6,
+      "retained_bands": 6
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 16,
+          "observed": 0.828125,
+          "fitted": 0.9118345545589487,
+          "error": -0.08370955455894868
+        },
+        {
+          "decile": 2,
+          "cells": 16,
+          "observed": 0.90625,
+          "fitted": 0.8580729166666666,
+          "error": 0.04817708333333337
+        },
+        {
+          "decile": 3,
+          "cells": 15,
+          "observed": 0.6833333333333333,
+          "fitted": 0.8139067206746994,
+          "error": -0.13057338734136603
+        },
+        {
+          "decile": 4,
+          "cells": 15,
+          "observed": 0.8833333333333333,
+          "fitted": 0.786742424242424,
+          "error": 0.09659090909090928
+        },
+        {
+          "decile": 5,
+          "cells": 15,
+          "observed": 0.8,
+          "fitted": 0.7886363636363635,
+          "error": 0.011363636363636576
+        },
+        {
+          "decile": 6,
+          "cells": 15,
+          "observed": 0.5333333333333333,
+          "fitted": 0.6234439558011252,
+          "error": -0.09011062246779189
+        },
+        {
+          "decile": 7,
+          "cells": 15,
+          "observed": 0.4166666666666667,
+          "fitted": 0.32866240727863205,
+          "error": 0.08800425938803463
+        },
+        {
+          "decile": 8,
+          "cells": 15,
+          "observed": 0.25806451612903225,
+          "fitted": 0.21580645161290327,
+          "error": 0.042258064516128985
+        },
+        {
+          "decile": 9,
+          "cells": 15,
+          "observed": 0.1,
+          "fitted": 0.12028338788458726,
+          "error": -0.02028338788458725
+        },
+        {
+          "decile": 10,
+          "cells": 15,
+          "observed": 0.08064516129032258,
+          "fitted": 0.02535304224232921,
+          "error": 0.05529211904799337
+        }
+      ],
+      "rms": 0.07546901253937872
+    }
+  },
+  "o3_inspect": {
+    "n_cells": 155,
+    "n_families": 68,
+    "rho": {
+      "logistic": 0.6236352968968573,
+      "isotonic": 0.6963309877549116,
+      "spline": 0.6352886241847107
+    },
+    "alpha": {
+      "logistic": 0.3428438970813628,
+      "isotonic": 0.3942344406888366,
+      "spline": 0.35016619315899816
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.3784001684367194,
+          0.9406539503609833
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8272144858761358
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.3860810296030523,
+          1.1028309500145907
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9797207744228277
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.3838872754410723,
+          0.9625216686730442
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8421786545478437
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 8,
+      "penalty": 10.0,
+      "cv_logloss": 0.4037644972590748
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 54,
+          "attempts": 60,
+          "dispersion": 43.33333333333333,
+          "p": 0.0008999100089991,
+          "minority_outcomes": 6,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 72,
+          "attempts": 80,
+          "dispersion": 80.0,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 8,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 73,
+          "attempts": 76,
+          "dispersion": 29.844748858447474,
+          "p": 0.11548845115488451,
+          "minority_outcomes": 3,
+          "informative": false
+        },
+        {
+          "band": 4,
+          "cells": 20,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 71,
+          "attempts": 80,
+          "dispersion": 37.433489827856015,
+          "p": 0.0072992700729927005,
+          "minority_outcomes": 9,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 16,
+          "xmin": 7.421324301176631,
+          "xmax": 8.319590840063517,
+          "successes": 18,
+          "attempts": 66,
+          "dispersion": 43.06041666666667,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 18,
+          "informative": true
+        },
+        {
+          "band": 6,
+          "cells": 28,
+          "xmin": 8.43303037143266,
+          "xmax": 9.377210530388552,
+          "successes": 25,
+          "attempts": 112,
+          "dispersion": 84.60505747126437,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 25,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 79.12903563279593,
+      "combined_p": 7.436289203134342e-13,
+      "significant_bands": 5,
+      "retained_bands": 5
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 16,
+          "observed": 0.953125,
+          "fitted": 0.9938913099124698,
+          "error": -0.04076630991246977
+        },
+        {
+          "decile": 2,
+          "cells": 16,
+          "observed": 0.953125,
+          "fitted": 0.941875,
+          "error": 0.011249999999999982
+        },
+        {
+          "decile": 3,
+          "cells": 16,
+          "observed": 0.875,
+          "fitted": 0.9300959701937099,
+          "error": -0.05509597019370993
+        },
+        {
+          "decile": 4,
+          "cells": 16,
+          "observed": 0.984375,
+          "fitted": 0.915015243902439,
+          "error": 0.06935975609756095
+        },
+        {
+          "decile": 5,
+          "cells": 16,
+          "observed": 0.921875,
+          "fitted": 0.9165396341463415,
+          "error": 0.005335365853658458
+        },
+        {
+          "decile": 6,
+          "cells": 15,
+          "observed": 0.75,
+          "fitted": 0.7920453587653297,
+          "error": -0.042045358765329666
+        },
+        {
+          "decile": 7,
+          "cells": 15,
+          "observed": 0.25806451612903225,
+          "fitted": 0.39929591408337406,
+          "error": -0.1412313979543418
+        },
+        {
+          "decile": 8,
+          "cells": 15,
+          "observed": 0.4666666666666667,
+          "fitted": 0.29778442450426496,
+          "error": 0.16888224216240172
+        },
+        {
+          "decile": 9,
+          "cells": 15,
+          "observed": 0.13333333333333333,
+          "fitted": 0.1642454140985873,
+          "error": -0.03091208076525398
+        },
+        {
+          "decile": 10,
+          "cells": 15,
+          "observed": 0.15,
+          "fitted": 0.07512381293096643,
+          "error": 0.07487618706903357
+        }
+      ],
+      "rms": 0.08152336729861492
+    }
+  },
+  "gpt_5_2025_08_07_inspect": {
+    "n_cells": 157,
+    "n_families": 69,
+    "rho": {
+      "logistic": 0.696627523224331,
+      "isotonic": 0.7780788817361783,
+      "spline": 0.6887831175348088
+    },
+    "alpha": {
+      "logistic": 0.273813916401024,
+      "isotonic": 0.3004164544266282,
+      "spline": 0.28965396432490104
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.5296926828961852,
+          0.9070682174074893
+        ],
+        "alpha_ci": [
+          0.0,
+          0.7154897078341168
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.5781353266855843,
+          1.0188537958368016
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8066825247973711
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.521206046717007,
+          0.905390843359287
+        ],
+        "alpha_ci": [
+          0.0,
+          0.7311886871425383
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 6,
+      "penalty": 0.01,
+      "cv_logloss": 0.4578268605436972
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 56,
+          "attempts": 60,
+          "dispersion": 35.892857142857146,
+          "p": 0.0057994200579942,
+          "minority_outcomes": 4,
+          "informative": false
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 70,
+          "attempts": 80,
+          "dispersion": 66.28571428571428,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 10,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 72,
+          "attempts": 76,
+          "dispersion": 45.91666666666663,
+          "p": 0.0006999300069993001,
+          "minority_outcomes": 4,
+          "informative": false
+        },
+        {
+          "band": 4,
+          "cells": 20,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 77,
+          "attempts": 80,
+          "dispersion": 31.515151515151537,
+          "p": 0.0892910708929107,
+          "minority_outcomes": 3,
+          "informative": false
+        },
+        {
+          "band": 5,
+          "cells": 16,
+          "xmin": 7.421324301176631,
+          "xmax": 8.319590840063517,
+          "successes": 22,
+          "attempts": 64,
+          "dispersion": 48.484848484848484,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 22,
+          "informative": true
+        },
+        {
+          "band": 6,
+          "cells": 28,
+          "xmin": 8.43303037143266,
+          "xmax": 9.377210530388552,
+          "successes": 44,
+          "attempts": 117,
+          "dispersion": 98.67412826899128,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 44,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 55.262642201859094,
+      "combined_p": 4.1025318572854354e-10,
+      "significant_bands": 3,
+      "retained_bands": 3
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 16,
+          "observed": 0.921875,
+          "fitted": 0.9711417825730178,
+          "error": -0.04926678257301775
+        },
+        {
+          "decile": 2,
+          "cells": 16,
+          "observed": 0.984375,
+          "fitted": 0.9458369502314815,
+          "error": 0.03853804976851849
+        },
+        {
+          "decile": 3,
+          "cells": 16,
+          "observed": 0.84375,
+          "fitted": 0.9319351782557057,
+          "error": -0.08818517825570571
+        },
+        {
+          "decile": 4,
+          "cells": 16,
+          "observed": 0.984375,
+          "fitted": 0.9170138888888888,
+          "error": 0.0673611111111112
+        },
+        {
+          "decile": 5,
+          "cells": 16,
+          "observed": 0.921875,
+          "fitted": 0.9184027777777778,
+          "error": 0.00347222222222221
+        },
+        {
+          "decile": 6,
+          "cells": 16,
+          "observed": 0.7323943661971831,
+          "fitted": 0.7893373028589771,
+          "error": -0.05694293666179395
+        },
+        {
+          "decile": 7,
+          "cells": 16,
+          "observed": 0.234375,
+          "fitted": 0.41581336428587035,
+          "error": -0.18143836428587035
+        },
+        {
+          "decile": 8,
+          "cells": 15,
+          "observed": 0.5737704918032787,
+          "fitted": 0.3608928329494649,
+          "error": 0.21287765885381377
+        },
+        {
+          "decile": 9,
+          "cells": 15,
+          "observed": 0.31746031746031744,
+          "fitted": 0.3413276505887206,
+          "error": -0.023867333128403168
+        },
+        {
+          "decile": 10,
+          "cells": 15,
+          "observed": 0.29508196721311475,
+          "fitted": 0.20013527435488662,
+          "error": 0.09494669285822813
+        }
+      ],
+      "rms": 0.10358687089162952
+    }
+  },
+  "claude_4_opus_inspect": {
+    "n_cells": 157,
+    "n_families": 69,
+    "rho": {
+      "logistic": 0.5878184971227703,
+      "isotonic": 0.6479587551789284,
+      "spline": 0.5962444824745113
+    },
+    "alpha": {
+      "logistic": 0.37489564367248035,
+      "isotonic": 0.4037438102179595,
+      "spline": 0.3857558240194038
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.3922759597844116,
+          0.8170494754743189
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8172651440212066
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.4061728234212607,
+          0.9119849050528529
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9279769722893795
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.39143317153790713,
+          0.8231981644752291
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8440428819420273
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 8,
+      "penalty": 10.0,
+      "cv_logloss": 0.5125331402408169
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 79,
+          "attempts": 104,
+          "dispersion": 71.8258227848101,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 25,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 110,
+          "attempts": 120,
+          "dispersion": 98.72727272727269,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 10,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 117,
+          "attempts": 128,
+          "dispersion": 59.57420357420357,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 11,
+          "informative": true
+        },
+        {
+          "band": 4,
+          "cells": 20,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 107,
+          "attempts": 128,
+          "dispersion": 70.57943925233644,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 21,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 16,
+          "xmin": 7.421324301176631,
+          "xmax": 8.319590840063517,
+          "successes": 18,
+          "attempts": 94,
+          "dispersion": 65.3955722639933,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 18,
+          "informative": true
+        },
+        {
+          "band": 6,
+          "cells": 28,
+          "xmin": 8.43303037143266,
+          "xmax": 9.377210530388552,
+          "successes": 39,
+          "attempts": 170,
+          "dispersion": 114.24125492827783,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 39,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 110.52528440371817,
+      "combined_p": 4.710632300748415e-18,
+      "significant_bands": 6,
+      "retained_bands": 6
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 16,
+          "observed": 0.8260869565217391,
+          "fitted": 0.941937628201827,
+          "error": -0.11585067168008789
+        },
+        {
+          "decile": 2,
+          "cells": 16,
+          "observed": 0.8482142857142857,
+          "fitted": 0.8607498412447911,
+          "error": -0.012535555530505449
+        },
+        {
+          "decile": 3,
+          "cells": 16,
+          "observed": 0.8958333333333334,
+          "fitted": 0.8590278500104015,
+          "error": 0.036805483322931876
+        },
+        {
+          "decile": 4,
+          "cells": 16,
+          "observed": 0.9259259259259259,
+          "fitted": 0.8591217549120176,
+          "error": 0.06680417101390834
+        },
+        {
+          "decile": 5,
+          "cells": 16,
+          "observed": 0.8461538461538461,
+          "fitted": 0.8562127840181879,
+          "error": -0.010058937864341755
+        },
+        {
+          "decile": 6,
+          "cells": 16,
+          "observed": 0.6458333333333334,
+          "fitted": 0.691502036090421,
+          "error": -0.045668702757087676
+        },
+        {
+          "decile": 7,
+          "cells": 16,
+          "observed": 0.2619047619047619,
+          "fitted": 0.314449117425911,
+          "error": -0.052544355521149055
+        },
+        {
+          "decile": 8,
+          "cells": 15,
+          "observed": 0.32941176470588235,
+          "fitted": 0.25381655292255323,
+          "error": 0.07559521178332912
+        },
+        {
+          "decile": 9,
+          "cells": 15,
+          "observed": 0.22330097087378642,
+          "fitted": 0.19054504264164127,
+          "error": 0.032755928232145154
+        },
+        {
+          "decile": 10,
+          "cells": 15,
+          "observed": 0.09722222222222222,
+          "fitted": 0.06805726151434727,
+          "error": 0.029164960707874957
+        }
+      ],
+      "rms": 0.05655250913999358
+    }
+  },
+  "claude_4_1_opus_inspect": {
+    "n_cells": 156,
+    "n_families": 68,
+    "rho": {
+      "logistic": 0.6640877061632723,
+      "isotonic": 0.7273440944325672,
+      "spline": 0.6738173271100394
+    },
+    "alpha": {
+      "logistic": 0.30316120050282747,
+      "isotonic": 0.36661883240140986,
+      "spline": 0.3189606263376518
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.45288773980349345,
+          0.9053217003121946
+        ],
+        "alpha_ci": [
+          0.0,
+          0.7937113503773604
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.46122067836183667,
+          1.0268721506614527
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9614331174807174
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.45523810483545024,
+          0.9136773830866074
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8010451274204023
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 8,
+      "penalty": 10.0,
+      "cv_logloss": 0.4837087061211069
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 48,
+          "attempts": 60,
+          "dispersion": 44.375000000000014,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 12,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 71,
+          "attempts": 80,
+          "dispersion": 72.48826291079808,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 9,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 71,
+          "attempts": 76,
+          "dispersion": 63.797183098591574,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 5,
+          "informative": true
+        },
+        {
+          "band": 4,
+          "cells": 20,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 71,
+          "attempts": 80,
+          "dispersion": 52.45696400625976,
+          "p": 0.00029997000299970003,
+          "minority_outcomes": 9,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 16,
+          "xmin": 7.421324301176631,
+          "xmax": 8.319590840063517,
+          "successes": 17,
+          "attempts": 64,
+          "dispersion": 47.339173967459324,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 17,
+          "informative": true
+        },
+        {
+          "band": 6,
+          "cells": 28,
+          "xmin": 8.43303037143266,
+          "xmax": 9.377210530388552,
+          "successes": 23,
+          "attempts": 112,
+          "dispersion": 79.82804103566193,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 23,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 108.32805982638196,
+      "combined_p": 1.2806719604705137e-17,
+      "significant_bands": 6,
+      "retained_bands": 6
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 16,
+          "observed": 0.875,
+          "fitted": 0.935137620765467,
+          "error": -0.060137620765467026
+        },
+        {
+          "decile": 2,
+          "cells": 16,
+          "observed": 0.875,
+          "fitted": 0.8862677348336594,
+          "error": -0.011267734833659393
+        },
+        {
+          "decile": 3,
+          "cells": 16,
+          "observed": 0.859375,
+          "fitted": 0.8854880136986301,
+          "error": -0.02611301369863006
+        },
+        {
+          "decile": 4,
+          "cells": 16,
+          "observed": 0.9375,
+          "fitted": 0.884417808219178,
+          "error": 0.05308219178082196
+        },
+        {
+          "decile": 5,
+          "cells": 16,
+          "observed": 0.890625,
+          "fitted": 0.8850599315068493,
+          "error": 0.005565068493150749
+        },
+        {
+          "decile": 6,
+          "cells": 16,
+          "observed": 0.703125,
+          "fitted": 0.6918665109026463,
+          "error": 0.011258489097353719
+        },
+        {
+          "decile": 7,
+          "cells": 15,
+          "observed": 0.16666666666666666,
+          "fitted": 0.34368599714118775,
+          "error": -0.1770193304745211
+        },
+        {
+          "decile": 8,
+          "cells": 15,
+          "observed": 0.4666666666666667,
+          "fitted": 0.2617011494252874,
+          "error": 0.2049655172413793
+        },
+        {
+          "decile": 9,
+          "cells": 15,
+          "observed": 0.16666666666666666,
+          "fitted": 0.17535720072677027,
+          "error": -0.008690534060103616
+        },
+        {
+          "decile": 10,
+          "cells": 15,
+          "observed": 0.05,
+          "fitted": 0.04057336465184307,
+          "error": 0.00942663534815693
+        }
+      ],
+      "rms": 0.08995105383945931
+    }
+  },
+  "claude_opus_4_5_inspect": {
+    "n_cells": 157,
+    "n_families": 69,
+    "rho": {
+      "logistic": 0.8411961135743743,
+      "isotonic": 0.9858583607578271,
+      "spline": 0.8459956699889598
+    },
+    "alpha": {
+      "logistic": 0.18059771958848336,
+      "isotonic": 0.19000680503260475,
+      "spline": 0.18128965884396328
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.6355661140930401,
+          1.1051242817455909
+        ],
+        "alpha_ci": [
+          0.0,
+          0.6712560417543341
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.7113166375223844,
+          1.3427177105202595
+        ],
+        "alpha_ci": [
+          0.0,
+          0.7582156578981282
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.6402468341975247,
+          1.1127834717406435
+        ],
+        "alpha_ci": [
+          0.0,
+          0.6662764593553118
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 5,
+      "penalty": 100.0,
+      "cv_logloss": 0.46361086271787866
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 53,
+          "attempts": 60,
+          "dispersion": 52.72237196765499,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 7,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 71,
+          "attempts": 80,
+          "dispersion": 72.48826291079808,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 9,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 75,
+          "attempts": 76,
+          "dispersion": 18.239999999999945,
+          "p": 1.0,
+          "minority_outcomes": 1,
+          "informative": false
+        },
+        {
+          "band": 4,
+          "cells": 20,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 75,
+          "attempts": 80,
+          "dispersion": 67.2,
+          "p": 0.00029997000299970003,
+          "minority_outcomes": 5,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 16,
+          "xmin": 7.421324301176631,
+          "xmax": 8.319590840063517,
+          "successes": 32,
+          "attempts": 64,
+          "dispersion": 58.0,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 32,
+          "informative": true
+        },
+        {
+          "band": 6,
+          "cells": 28,
+          "xmin": 8.43303037143266,
+          "xmax": 9.377210530388552,
+          "successes": 49,
+          "attempts": 112,
+          "dispersion": 96.76190476190477,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 49,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 89.90717909242893,
+      "combined_p": 5.5877814495161884e-15,
+      "significant_bands": 5,
+      "retained_bands": 5
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 16,
+          "observed": 1.0,
+          "fitted": 0.999182668843005,
+          "error": 0.0008173311569950048
+        },
+        {
+          "decile": 2,
+          "cells": 16,
+          "observed": 0.890625,
+          "fitted": 0.9305823789525692,
+          "error": -0.039957378952569234
+        },
+        {
+          "decile": 3,
+          "cells": 16,
+          "observed": 0.859375,
+          "fitted": 0.9259510869565217,
+          "error": -0.06657608695652173
+        },
+        {
+          "decile": 4,
+          "cells": 16,
+          "observed": 1.0,
+          "fitted": 0.9239130434782609,
+          "error": 0.07608695652173914
+        },
+        {
+          "decile": 5,
+          "cells": 16,
+          "observed": 0.921875,
+          "fitted": 0.9250452898550725,
+          "error": -0.0031702898550725056
+        },
+        {
+          "decile": 6,
+          "cells": 16,
+          "observed": 0.84375,
+          "fitted": 0.8697117569703068,
+          "error": -0.025961756970306782
+        },
+        {
+          "decile": 7,
+          "cells": 16,
+          "observed": 0.390625,
+          "fitted": 0.5550802663232537,
+          "error": -0.1644552663232537
+        },
+        {
+          "decile": 8,
+          "cells": 15,
+          "observed": 0.6833333333333333,
+          "fitted": 0.4720919540229885,
+          "error": 0.21124137931034487
+        },
+        {
+          "decile": 9,
+          "cells": 15,
+          "observed": 0.4,
+          "fitted": 0.41218530534422804,
+          "error": -0.012185305344228015
+        },
+        {
+          "decile": 10,
+          "cells": 15,
+          "observed": 0.3,
+          "fitted": 0.2514086620064221,
+          "error": 0.0485913379935779
+        }
+      ],
+      "rms": 0.09310262014661065
+    }
+  },
+  "gemini_3_pro": {
+    "n_cells": 157,
+    "n_families": 69,
+    "rho": {
+      "logistic": 0.68526484300389,
+      "isotonic": 0.7276177190616973,
+      "spline": 0.6921553722585823
+    },
+    "alpha": {
+      "logistic": 0.33875857310448365,
+      "isotonic": 0.3495759270387751,
+      "spline": 0.33952860467106927
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.4618026302004448,
+          0.9938647818597193
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9782630015378655
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.4624995071524793,
+          1.0774425065755493
+        ],
+        "alpha_ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.46814713790592655,
+          0.9872648136258025
+        ],
+        "alpha_ci": [
+          0.0,
+          0.9744029455998094
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 5,
+      "penalty": 100.0,
+      "cv_logloss": 0.44953313544363716
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 60,
+          "attempts": 60,
+          "dispersion": 0.0,
+          "p": 1.0,
+          "minority_outcomes": 0,
+          "informative": false
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 70,
+          "attempts": 80,
+          "dispersion": 70.85714285714285,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 10,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 73,
+          "attempts": 76,
+          "dispersion": 56.219178082191775,
+          "p": 0.0007999200079992001,
+          "minority_outcomes": 3,
+          "informative": false
+        },
+        {
+          "band": 4,
+          "cells": 20,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 74,
+          "attempts": 80,
+          "dispersion": 29.549549549549567,
+          "p": 0.020397960203979604,
+          "minority_outcomes": 6,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 16,
+          "xmin": 7.421324301176631,
+          "xmax": 8.319590840063517,
+          "successes": 22,
+          "attempts": 64,
+          "dispersion": 39.61904761904762,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 22,
+          "informative": true
+        },
+        {
+          "band": 6,
+          "cells": 28,
+          "xmin": 8.43303037143266,
+          "xmax": 9.377210530388552,
+          "successes": 41,
+          "attempts": 112,
+          "dispersion": 97.99519065613192,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 41,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 63.047282948123694,
+      "combined_p": 1.172621469059221e-10,
+      "significant_bands": 3,
+      "retained_bands": 4
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 16,
+          "observed": 1.0,
+          "fitted": 0.99999,
+          "error": 9.99999999995449e-06
+        },
+        {
+          "decile": 2,
+          "cells": 16,
+          "observed": 1.0,
+          "fitted": 0.99999,
+          "error": 9.99999999995449e-06
+        },
+        {
+          "decile": 3,
+          "cells": 16,
+          "observed": 0.84375,
+          "fitted": 0.9580362718269992,
+          "error": -0.11428627182699924
+        },
+        {
+          "decile": 4,
+          "cells": 16,
+          "observed": 0.953125,
+          "fitted": 0.9159073586474501,
+          "error": 0.0372176413525499
+        },
+        {
+          "decile": 5,
+          "cells": 16,
+          "observed": 0.984375,
+          "fitted": 0.9151451635254989,
+          "error": 0.0692298364745011
+        },
+        {
+          "decile": 6,
+          "cells": 16,
+          "observed": 0.828125,
+          "fitted": 0.8616339296990492,
+          "error": -0.03350892969904917
+        },
+        {
+          "decile": 7,
+          "cells": 16,
+          "observed": 0.34375,
+          "fitted": 0.5036871673043076,
+          "error": -0.15993716730430763
+        },
+        {
+          "decile": 8,
+          "cells": 15,
+          "observed": 0.5666666666666667,
+          "fitted": 0.39425287356321836,
+          "error": 0.1724137931034483
+        },
+        {
+          "decile": 9,
+          "cells": 15,
+          "observed": 0.26666666666666666,
+          "fitted": 0.2841965624768194,
+          "error": -0.01752989581015274
+        },
+        {
+          "decile": 10,
+          "cells": 15,
+          "observed": 0.2833333333333333,
+          "fitted": 0.19921561887578024,
+          "error": 0.08411771445755309
+        }
+      ],
+      "rms": 0.09113266387752846
+    }
+  },
+  "claude_opus_4_6_inspect": {
+    "n_cells": 157,
+    "n_families": 69,
+    "rho": {
+      "logistic": 0.7370331587327121,
+      "isotonic": 0.8647751261580828,
+      "spline": 0.7384049798389224
+    },
+    "alpha": {
+      "logistic": 0.2403506238611375,
+      "isotonic": 0.2618892774271947,
+      "spline": 0.2392130113169571
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.5556536443568632,
+          0.9699804970897795
+        ],
+        "alpha_ci": [
+          0.0,
+          0.7609355567712366
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.6274501664711886,
+          1.1705562264337854
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8593712964428908
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.5537728667713172,
+          0.9688533880627258
+        ],
+        "alpha_ci": [
+          0.0,
+          0.7523410497683064
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 5,
+      "penalty": 100.0,
+      "cv_logloss": 0.4756422753683362
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 81,
+          "attempts": 90,
+          "dispersion": 73.33333333333336,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 9,
+          "informative": true
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 107,
+          "attempts": 119,
+          "dispersion": 119.00000000000004,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 12,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 114,
+          "attempts": 114,
+          "dispersion": 0.0,
+          "p": 1.0,
+          "minority_outcomes": 0,
+          "informative": false
+        },
+        {
+          "band": 4,
+          "cells": 20,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 112,
+          "attempts": 120,
+          "dispersion": 71.78571428571429,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 8,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 16,
+          "xmin": 7.421324301176631,
+          "xmax": 8.319590840063517,
+          "successes": 57,
+          "attempts": 105,
+          "dispersion": 94.49424342105262,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 48,
+          "informative": true
+        },
+        {
+          "band": 6,
+          "cells": 28,
+          "xmin": 8.43303037143266,
+          "xmax": 9.377210530388552,
+          "successes": 91,
+          "attempts": 173,
+          "dispersion": 138.90773251139106,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 82,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 92.10440366976515,
+      "combined_p": 2.046920095461011e-15,
+      "significant_bands": 5,
+      "retained_bands": 5
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 16,
+          "observed": 0.9479166666666666,
+          "fitted": 0.9467070259198774,
+          "error": 0.0012096407467891979
+        },
+        {
+          "decile": 2,
+          "cells": 16,
+          "observed": 0.90625,
+          "fitted": 0.9439212648398417,
+          "error": -0.037671264839841734
+        },
+        {
+          "decile": 3,
+          "cells": 16,
+          "observed": 0.8736842105263158,
+          "fitted": 0.9434605212918462,
+          "error": -0.06977631076553037
+        },
+        {
+          "decile": 4,
+          "cells": 16,
+          "observed": 1.0,
+          "fitted": 0.9418886198547215,
+          "error": 0.0581113801452785
+        },
+        {
+          "decile": 5,
+          "cells": 16,
+          "observed": 0.9791666666666666,
+          "fitted": 0.9421657103384535,
+          "error": 0.0370009563282131
+        },
+        {
+          "decile": 6,
+          "cells": 16,
+          "observed": 0.8645833333333334,
+          "fitted": 0.8916507776324032,
+          "error": -0.02706744429906982
+        },
+        {
+          "decile": 7,
+          "cells": 16,
+          "observed": 0.48514851485148514,
+          "fitted": 0.6699772725220215,
+          "error": -0.18482875767053641
+        },
+        {
+          "decile": 8,
+          "cells": 15,
+          "observed": 0.7659574468085106,
+          "fitted": 0.5981592786654,
+          "error": 0.16779816814311066
+        },
+        {
+          "decile": 9,
+          "cells": 15,
+          "observed": 0.5054945054945055,
+          "fitted": 0.49179295232245135,
+          "error": 0.013701553172054126
+        },
+        {
+          "decile": 10,
+          "cells": 15,
+          "observed": 0.3684210526315789,
+          "fitted": 0.30620732241883664,
+          "error": 0.06221373021274229
+        }
+      ],
+      "rms": 0.08839917785953687
+    }
+  },
+  "gpt_5_1_codex_max_inspect": {
+    "n_cells": 157,
+    "n_families": 69,
+    "rho": {
+      "logistic": 0.7218233084762178,
+      "isotonic": 0.7896452135479706,
+      "spline": 0.7251918470012169
+    },
+    "alpha": {
+      "logistic": 0.3078145731440764,
+      "isotonic": 0.3380012631231206,
+      "spline": 0.31060124456072896
+    },
+    "cluster_intervals": {
+      "logistic": {
+        "rho_ci": [
+          0.533136579230785,
+          0.9509624119878901
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8005188398064479
+        ]
+      },
+      "isotonic": {
+        "rho_ci": [
+          0.5811384739139901,
+          1.042644914337679
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8819257994670345
+        ]
+      },
+      "spline": {
+        "rho_ci": [
+          0.5331386096345618,
+          0.9561988495091135
+        ],
+        "alpha_ci": [
+          0.0,
+          0.8000177273552743
+        ]
+      }
+    },
+    "n_bootstrap": 2000,
+    "spline": {
+      "df": 8,
+      "penalty": 100.0,
+      "cv_logloss": 0.4197011674002387
+    },
+    "permutation": {
+      "bands": [
+        {
+          "band": 1,
+          "cells": 15,
+          "xmin": 1.6059683588414584,
+          "xmax": 2.605731365815728,
+          "successes": 87,
+          "attempts": 90,
+          "dispersion": 12.413793103448281,
+          "p": 0.9867013298670133,
+          "minority_outcomes": 3,
+          "informative": false
+        },
+        {
+          "band": 2,
+          "cells": 20,
+          "xmin": 2.6498453523060106,
+          "xmax": 3.636334602442182,
+          "successes": 108,
+          "attempts": 120,
+          "dispersion": 120.00000000000003,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 12,
+          "informative": true
+        },
+        {
+          "band": 3,
+          "cells": 19,
+          "xmin": 3.679198570566922,
+          "xmax": 4.654550108646999,
+          "successes": 112,
+          "attempts": 114,
+          "dispersion": 17.303571428571377,
+          "p": 1.0,
+          "minority_outcomes": 2,
+          "informative": false
+        },
+        {
+          "band": 4,
+          "cells": 20,
+          "xmin": 4.7521062993251935,
+          "xmax": 5.704318677760832,
+          "successes": 109,
+          "attempts": 120,
+          "dispersion": 49.94161801501251,
+          "p": 0.00019998000199980003,
+          "minority_outcomes": 11,
+          "informative": true
+        },
+        {
+          "band": 5,
+          "cells": 16,
+          "xmin": 7.421324301176631,
+          "xmax": 8.319590840063517,
+          "successes": 37,
+          "attempts": 97,
+          "dispersion": 84.99151651651653,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 37,
+          "informative": true
+        },
+        {
+          "band": 6,
+          "cells": 28,
+          "xmin": 8.43303037143266,
+          "xmax": 9.377210530388552,
+          "successes": 71,
+          "attempts": 168,
+          "dispersion": 130.4335704951358,
+          "p": 9.999000099990002e-05,
+          "minority_outcomes": 71,
+          "informative": true
+        }
+      ],
+      "fisher_stat": 72.29722857469223,
+      "combined_p": 1.7119571001766356e-12,
+      "significant_bands": 4,
+      "retained_bands": 4
+    },
+    "calibration": {
+      "isotonic": [
+        {
+          "decile": 1,
+          "cells": 16,
+          "observed": 0.9895833333333334,
+          "fitted": 0.9979577914942975,
+          "error": -0.00837445816096416
+        },
+        {
+          "decile": 2,
+          "cells": 16,
+          "observed": 0.9791666666666666,
+          "fitted": 0.9808333333333333,
+          "error": -0.0016666666666667052
+        },
+        {
+          "decile": 3,
+          "cells": 16,
+          "observed": 0.875,
+          "fitted": 0.957522095172481,
+          "error": -0.08252209517248099
+        },
+        {
+          "decile": 4,
+          "cells": 16,
+          "observed": 0.9895833333333334,
+          "fitted": 0.9327876984126983,
+          "error": 0.05679563492063511
+        },
+        {
+          "decile": 5,
+          "cells": 16,
+          "observed": 0.9583333333333334,
+          "fitted": 0.933531746031746,
+          "error": 0.024801587301587324
+        },
+        {
+          "decile": 6,
+          "cells": 16,
+          "observed": 0.7604166666666666,
+          "fitted": 0.8037170990785074,
+          "error": -0.043300432411840784
+        },
+        {
+          "decile": 7,
+          "cells": 16,
+          "observed": 0.29896907216494845,
+          "fitted": 0.5042788542838017,
+          "error": -0.20530978211885326
+        },
+        {
+          "decile": 8,
+          "cells": 15,
+          "observed": 0.6444444444444445,
+          "fitted": 0.4316758747697974,
+          "error": 0.21276856967464708
+        },
+        {
+          "decile": 9,
+          "cells": 15,
+          "observed": 0.35555555555555557,
+          "fitted": 0.36055795803608753,
+          "error": -0.0050024024805319645
+        },
+        {
+          "decile": 10,
+          "cells": 15,
+          "observed": 0.24444444444444444,
+          "fitted": 0.1627635666202257,
+          "error": 0.08168087782421873
+        }
+      ],
+      "rms": 0.10330438352388081
+    }
+  }
+}

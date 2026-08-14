@@ -1,0 +1,32 @@
+\begin{table}[t]
+\centering
+\caption{Binarization robustness.  Binary $\widehat\rho$ and the continuous-
+score ICC use 60--69 task-family clusters; the native-only column uses the
+reported 33--35 clusters.  Brackets are 95\% whole-family bootstrap intervals
+from 2,000 resamples.  The moment estimators are unconstrained, so estimates or
+interval endpoints may exceed one in finite samples.}
+\label{tab:q4-binarization}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrr}
+\toprule
+Model & Binary $\widehat\rho$ [CI] & Continuous ICC [CI] & Native clusters & Native $\widehat\rho$ [CI] \\
+\midrule
+GPT-4 (1106)      & .601 [.422,.801] & .543 [.422,.672] & 34 & .592 [.420,.804] \\
+GPT-4 Turbo       & .595 [.347,.865] & .548 [.355,.690] & 34 & .636 [.379,.897] \\
+Claude 3 Opus     & .526 [.321,.765] & .469 [.330,.608] & 35 & .539 [.329,.784] \\
+Claude 3.5 (Jun.) & .626 [.491,.753] & .614 [.503,.711] & 35 & .647 [.510,.770] \\
+Claude 3.5 (Oct.) & .627 [.469,.784] & .656 [.540,.752] & 33 & .670 [.468,.883] \\
+o1                & .554 [.420,.705] & .567 [.458,.687] & 35 & .554 [.382,.758] \\
+Claude 3.7 Sonnet & .694 [.423,1.041] & .664 [.519,.778] & 34 & .604 [.256,1.172] \\
+o3                & .624 [.403,.927] & .617 [.486,.750] & 35 & .355 [.161,.691] \\
+GPT-5             & .697 [.535,.892] & .712 [.622,.801] & 35 & .650 [.392,.989] \\
+Claude 4 Opus     & .588 [.393,.822] & .638 [.510,.739] & 35 & .540 [.254,1.010] \\
+Claude 4.1 Opus   & .664 [.458,.927] & .684 [.568,.777] & 35 & .607 [.296,1.043] \\
+Claude Opus 4.5   & .841 [.624,1.096] & .819 [.719,.900] & 35 & .847 [.476,1.355] \\
+Gemini 3 Pro      & .685 [.460,.977] & .718 [.584,.831] & 35 & 1.053 [.510,1.745] \\
+Claude Opus 4.6   & .737 [.545,.955] & .779 [.678,.868] & 35 & .747 [.383,1.225] \\
+GPT-5.1 Codex Max & .722 [.534,.969] & .683 [.569,.784] & 35 & .616 [.300,1.036] \\
+\bottomrule
+\end{tabular}
+\end{table}

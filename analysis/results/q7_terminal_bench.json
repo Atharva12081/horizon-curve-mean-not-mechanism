@@ -1,0 +1,245 @@
+{
+  "summary": {
+    "eligible_submissions": 18,
+    "positive_ci_submissions": 18,
+    "mean_rho": 0.7340669314350368,
+    "median_rho": 0.7626679502683942,
+    "qualification": "Structurally promising public repeat dataset; not yet a clean replication until seed/temperature and randomized task-state identity are verified."
+  },
+  "submissions": {
+    "terminal-bench-core:0.1.1/20250906_orchestrator_claude-4.1-opus": {
+      "n_tasks": 77,
+      "n_runs": 380,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.41578947368421054,
+      "rho": 0.6501533350228414,
+      "task_bootstrap_ci": [
+        0.5239244461179247,
+        0.7774164124392299
+      ]
+    },
+    "terminal-bench-core@0.1.1/20250711_openhands_claude-4-sonnet": {
+      "n_tasks": 77,
+      "n_runs": 378,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.43386243386243384,
+      "rho": 0.8176262426691013,
+      "task_bootstrap_ci": [
+        0.7055157981957096,
+        0.9260161635083175
+      ]
+    },
+    "terminal-bench-core@0.1.1/20250811_cursor-cli_claude-4-sonnet": {
+      "n_tasks": 75,
+      "n_runs": 371,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.2830188679245283,
+      "rho": 0.6592236557772392,
+      "task_bootstrap_ci": [
+        0.4840113518023996,
+        0.8538861266171431
+      ]
+    },
+    "terminal-bench-core@0.1.1/20250825_swe-agent-mini_claude-4-sonnet": {
+      "n_tasks": 65,
+      "n_runs": 272,
+      "min_repeats": 3,
+      "median_repeats": 4.0,
+      "max_repeats": 6,
+      "pass_at_1": 0.21691176470588236,
+      "rho": 0.7861198715752292,
+      "task_bootstrap_ci": [
+        0.49491094692190063,
+        1.1040358552013663
+      ]
+    },
+    "terminal-bench-core@0.1.1/20250902_orchestrator_claude-4-sonnet": {
+      "n_tasks": 75,
+      "n_runs": 366,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.3879781420765027,
+      "rho": 0.5872033159655241,
+      "task_bootstrap_ci": [
+        0.45908696191805265,
+        0.7191458627214007
+      ]
+    },
+    "terminal-bench-core@0.1.1/20250902_orchestrator_qwen-3-coder-480B": {
+      "n_tasks": 71,
+      "n_runs": 347,
+      "min_repeats": 4,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.21902017291066284,
+      "rho": 0.490286700191662,
+      "task_bootstrap_ci": [
+        0.2871038420796147,
+        0.7296597989339497
+      ]
+    },
+    "terminal-bench-core@0.1.1/20250923_droid_claude-4-1-opus": {
+      "n_tasks": 78,
+      "n_runs": 389,
+      "min_repeats": 4,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.5989717223650386,
+      "rho": 0.791087299597661,
+      "task_bootstrap_ci": [
+        0.6589950861509993,
+        0.9190699713075464
+      ]
+    },
+    "terminal-bench-core@0.1.1/20250923_droid_claude-4-sonnet": {
+      "n_tasks": 78,
+      "n_runs": 388,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.5180412371134021,
+      "rho": 0.7592435296925566,
+      "task_bootstrap_ci": [
+        0.6589784014566981,
+        0.8513540749383355
+      ]
+    },
+    "terminal-bench-core@0.1.1/20250924_droid_gpt-5": {
+      "n_tasks": 77,
+      "n_runs": 382,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.5445026178010471,
+      "rho": 0.7160504285382957,
+      "task_bootstrap_ci": [
+        0.6031101416180903,
+        0.8276163756945273
+      ]
+    },
+    "terminal-bench-core@0.1.1/20250926_ante_claude-4-sonnet": {
+      "n_tasks": 78,
+      "n_runs": 387,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.5658914728682171,
+      "rho": 0.7660923708442318,
+      "task_bootstrap_ci": [
+        0.6532139215423167,
+        0.8741730696547955
+      ]
+    },
+    "terminal-bench-core@0.1.1/20251001_droid_claude-4-5-sonnet": {
+      "n_tasks": 78,
+      "n_runs": 387,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.5943152454780362,
+      "rho": 0.8106476974335789,
+      "task_bootstrap_ci": [
+        0.6904389921325775,
+        0.9269484640108314
+      ]
+    },
+    "terminal-bench-core@0.1.1/20251013_ante_claude_4-5_sonnet": {
+      "n_tasks": 78,
+      "n_runs": 389,
+      "min_repeats": 4,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.6195372750642674,
+      "rho": 0.8168489013229648,
+      "task_bootstrap_ci": [
+        0.6842266408443988,
+        0.9483812810242742
+      ]
+    },
+    "terminal-bench-core@0.1.1/20251016_apex_agent_gpt-5": {
+      "n_tasks": 80,
+      "n_runs": 398,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.4949748743718593,
+      "rho": 0.6682491246752224,
+      "task_bootstrap_ci": [
+        0.5605236530279666,
+        0.7711957826650706
+      ]
+    },
+    "terminal-bench-core@0.1.1/20251017_deepagent-desktop_claude-4-5-sonnet": {
+      "n_tasks": 76,
+      "n_runs": 378,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.5317460317460317,
+      "rho": 0.849536450939692,
+      "task_bootstrap_ci": [
+        0.7528267645287448,
+        0.9427750684286513
+      ]
+    },
+    "terminal-bench-core@0.1.1/20251019_apex_agent_claude-4-5-sonnet": {
+      "n_tasks": 79,
+      "n_runs": 393,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.6564885496183206,
+      "rho": 0.9274248454604493,
+      "task_bootstrap_ci": [
+        0.7715778096300575,
+        1.097402310841015
+      ]
+    },
+    "terminal-bench-core@0.1.1/20251026_iflow-cli_Qwen3-Coder-480A30": {
+      "n_tasks": 77,
+      "n_runs": 378,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.41005291005291006,
+      "rho": 0.6726697107372989,
+      "task_bootstrap_ci": [
+        0.5509709928929236,
+        0.7911694925823847
+      ]
+    },
+    "terminal-bench-core@0.1.1/20251108_abacusai-desktop_multiple": {
+      "n_tasks": 78,
+      "n_runs": 385,
+      "min_repeats": 3,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.6467532467532467,
+      "rho": 0.7986562790142382,
+      "task_bootstrap_ci": [
+        0.6354554181031435,
+        0.9607982428844121
+      ]
+    },
+    "terminal-bench-core@0.1.1/20251111_iflow-cli_Minimax-M2": {
+      "n_tasks": 76,
+      "n_runs": 376,
+      "min_repeats": 4,
+      "median_repeats": 5.0,
+      "max_repeats": 5,
+      "pass_at_1": 0.44680851063829785,
+      "rho": 0.6460850063728755,
+      "task_bootstrap_ci": [
+        0.5211279474421271,
+        0.7594770009671403
+      ]
+    }
+  }
+}

@@ -1,0 +1,159 @@
+% =============================================================================
+% premium.sty -- single-column research-report layout.
+%
+% Replaces neurips_2024.sty. Typographic programme:
+%   * body  : XCharter (Bitstream Charter), a transitional serif with a large
+%             x-height that stays legible at 10pt over a 6in measure.
+%   * math  : newtxmath in `charter' flavour, so math and text share stroke
+%             weight and x-height. Pairing Charter text with Computer Modern
+%             math is the single most common way a paper looks "assembled".
+%   * display: Helvetica (Nimbus Sans) bold for titles, headings, caption
+%             labels and run-in heads. The serif/sans split marks structure
+%             without rules or colour.
+% Everything is pdflatex, deliberately: experiments/lib/figstyle.py renders
+% figures through the PGF backend with pdflatex and \input's this same font
+% setup, so figure text and body text are the identical font at the identical
+% size. Switching the manuscript to xelatex would silently desynchronise them.
+% =============================================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{premium}[2026/07/19 single-column report style]
+
+% ---- page geometry ----------------------------------------------------------
+% 6.0in measure at 10pt gives ~78 characters per line, near the classical
+% optimum; wider measures need more leading than a report should carry.
+\RequirePackage[letterpaper,left=1.25in,right=1.25in,top=1.15in,bottom=1.15in]{geometry}
+
+% ---- fonts ------------------------------------------------------------------
+\RequirePackage[T1]{fontenc}
+\RequirePackage{XCharter}
+\RequirePackage[charter,vvarbb,scaled=1.02]{newtxmath}
+\RequirePackage{helvet}          % phv for \sffamily
+% URLs are handled by `url`/`hyperref` below. Avoid `hyphenat`'s `htt` option:
+% it predeclares unavailable typewriter font shapes and produces dozens of
+% harmless substitution warnings. The submission manuscript has no overfull
+% monospace identifiers without it.
+\linespread{1.045}               % Charter sets tight; open it slightly
+
+% ---- colour -----------------------------------------------------------------
+\RequirePackage[table]{xcolor}
+\definecolor{linkblue}{HTML}{2C6DAF}   % citations and cross-references
+\definecolor{boxgrey}{HTML}{F4F4F5}    % abstract panel
+\definecolor{rulegrey}{HTML}{D8D8DC}
+\definecolor{ourshl}{HTML}{EAF1F8}     % table row highlight for our results
+
+% ---- headings ---------------------------------------------------------------
+\RequirePackage{titlesec}
+\titleformat{\section}{\sffamily\bfseries\fontsize{12}{14}\selectfont}
+  {\thesection}{0.9em}{}
+\titleformat{\subsection}{\sffamily\bfseries\fontsize{10.5}{12.5}\selectfont}
+  {\thesubsection}{0.75em}{}
+\titleformat{\subsubsection}{\sffamily\bfseries\fontsize{10}{12}\selectfont}
+  {\thesubsubsection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.9ex plus .5ex minus .2ex}{0.9ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.5ex plus .4ex minus .2ex}{0.7ex plus .2ex}
+% Run-in heads: "Evaluation benchmarks." set in bold sans, sentence follows.
+% No trailing [.]: every \paragraph title in this manuscript already ends in a
+% period, and appending one yields "test..".
+\titleformat{\paragraph}[runin]{\sffamily\bfseries\fontsize{9.6}{11}\selectfont}
+  {}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{1.1ex plus .2ex}{0.6em}
+
+% ---- paragraphs: no indent, space between (matches the reference layout) ----
+\RequirePackage{parskip}
+\setlength{\parskip}{0.72\baselineskip plus 2pt minus 1pt}
+\setlength{\parindent}{0pt}
+
+% ---- captions ---------------------------------------------------------------
+% Label in bold sans, separated by a quad rather than a colon; caption text one
+% point below body size. Captions sit below tables as well as figures.
+\RequirePackage[font=small,labelfont={sf,bf},labelsep=quad,
+                justification=justified,singlelinecheck=false]{caption}
+\captionsetup[table]{skip=0.7em}
+\captionsetup[figure]{skip=0.8em}
+
+% ---- tables -----------------------------------------------------------------
+\RequirePackage{booktabs}
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\ours}{\rowcolor{ourshl}}   % highlight the row that is our result
+
+% ---- abstract panel ---------------------------------------------------------
+\RequirePackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\newenvironment{abstractbox}
+  {\begin{tcolorbox}[colback=boxgrey,colframe=boxgrey,boxrule=0pt,
+     arc=2.5pt,left=14pt,right=14pt,top=12pt,bottom=12pt,
+     enhanced,breakable]\small}
+  {\end{tcolorbox}}
+
+% ---- title block ------------------------------------------------------------
+% Left-aligned, sans bold, no rules. \premiumtitle{title}{authors}{affils}{meta}
+\newcommand{\premiumtitle}[4]{%
+  \begingroup
+  \raggedright
+  {\sffamily\bfseries\fontsize{19}{23}\selectfont #1\par}
+  \vspace{0.9em}
+  {\sffamily\bfseries\fontsize{9.8}{12}\selectfont #2\par}
+  \vspace{0.35em}
+  {\fontsize{9}{11.5}\selectfont #3\par}
+  \endgroup
+  \vspace{1.3em}
+}
+% ---- laboratory mark ----
+% Vector, drawn in TikZ; \input after xcolor because the file defines colours.
+\RequirePackage{tikz}
+\input{noema_mark}
+
+% The date / correspondence footer that sits inside the abstract panel, with
+% the laboratory lockup set flush right on the same block -- the position the
+% reference layout gives an institutional mark.
+% \par first: without it the metadata is appended to the abstract's final
+% paragraph and "Date:" runs into the prose mid-line.
+\newcommand{\premiummeta}[2]{%
+  \par\vspace{1.0em}
+  \noindent
+  \begin{minipage}[b]{0.625\linewidth}
+    % ragged: justifying a two-line block this narrow stretches
+    % "Correspondence: Atharva Parande at" into rivers and hyphenates the address
+    \raggedright
+    {\fontsize{9}{11.5}\selectfont
+     {\sffamily\bfseries Date:} #1\par
+     {\sffamily\bfseries Correspondence:} #2\par}
+  \end{minipage}%
+  \hfill
+  % 0.355, not 0.335: \noemalockup is an \mbox, so a hair too narrow here does
+  % not wrap, it puts ~5pt of the wordmark into the margin.
+  \begin{minipage}[b]{0.355\linewidth}
+    \raggedleft\noemalockup[8.2pt]
+  \end{minipage}%
+  \par
+}
+
+% ---- theorem environments ---------------------------------------------------
+% Headers in bold sans to sit with the section headings; bodies in italic-free
+% roman so long statements stay readable.
+% newtxmath already defines \openbox; let amsthm redefine it cleanly.
+\let\openbox\relax
+\RequirePackage{amsthm}
+\newtheoremstyle{premium}{1.1ex plus .3ex}{1.1ex plus .3ex}{\itshape}{0pt}
+  {\sffamily\bfseries}{.}{0.6em}{}
+\newtheoremstyle{premiumplain}{1.1ex plus .3ex}{1.1ex plus .3ex}{\normalfont}{0pt}
+  {\sffamily\bfseries}{.}{0.6em}{}
+\theoremstyle{premium}
+
+% ---- links ------------------------------------------------------------------
+\RequirePackage{url}
+\RequirePackage[colorlinks=true,linkcolor=linkblue,citecolor=linkblue,
+                urlcolor=linkblue,filecolor=linkblue,menucolor=linkblue,
+                runcolor=linkblue,anchorcolor=linkblue,
+                linktocpage=true]{hyperref}
+
+% ---- running feet: bare centred page number --------------------------------
+\RequirePackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\fontsize{9}{11}\selectfont\thepage}
+\fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[C]{\fontsize{9}{11}\selectfont\thepage}}
+
+\endinput

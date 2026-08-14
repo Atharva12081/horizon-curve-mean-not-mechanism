@@ -1,0 +1,433 @@
+{
+  "summary": {
+    "native_tasks": 90,
+    "native_cell_share": 0.5837362637362637,
+    "mean_native_binary_rho": 0.6437414021720931,
+    "mean_continuous_icc": 0.6474587155431892,
+    "native_ci_positive_models": 15,
+    "native_at_least_half_and_positive_models": 14,
+    "models": 15
+  },
+  "models": {
+    "gpt_4_1106_inspect": {
+      "n_cells": 147,
+      "n_native_cells": 86,
+      "native_cell_share": 0.5850340136054422,
+      "n_families": 65,
+      "n_native_families": 34,
+      "binary_rho": {
+        "estimate": 0.6010491232784121,
+        "ci": [
+          0.4220904004970306,
+          0.8006209562567745
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.5433109748148116,
+        "ci": [
+          0.4220805610915929,
+          0.6720554788398212
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.5918199411279489,
+        "ci": [
+          0.420033497846437,
+          0.8041476753768636
+        ]
+      }
+    },
+    "gpt_4_turbo_inspect": {
+      "n_cells": 147,
+      "n_native_cells": 85,
+      "native_cell_share": 0.5782312925170068,
+      "n_families": 65,
+      "n_native_families": 34,
+      "binary_rho": {
+        "estimate": 0.5952245315935362,
+        "ci": [
+          0.3469304624465414,
+          0.8647468827772168
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.5476163731359818,
+        "ci": [
+          0.35457487583353653,
+          0.6899007100566836
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.6364561137717933,
+        "ci": [
+          0.3787073123836375,
+          0.8970458146223593
+        ]
+      }
+    },
+    "claude_3_opus_inspect": {
+      "n_cells": 140,
+      "n_native_cells": 89,
+      "native_cell_share": 0.6357142857142857,
+      "n_families": 61,
+      "n_native_families": 35,
+      "binary_rho": {
+        "estimate": 0.5256431338215258,
+        "ci": [
+          0.3210134584469641,
+          0.7648141198064203
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.469391941900251,
+        "ci": [
+          0.33037462092189285,
+          0.6084934962411379
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.539132507198365,
+        "ci": [
+          0.32915927072813916,
+          0.7843295056728764
+        ]
+      }
+    },
+    "claude_3_5_sonnet_20240620_inspect": {
+      "n_cells": 139,
+      "n_native_cells": 88,
+      "native_cell_share": 0.6330935251798561,
+      "n_families": 60,
+      "n_native_families": 35,
+      "binary_rho": {
+        "estimate": 0.6260034399157008,
+        "ci": [
+          0.49076397868305977,
+          0.7526565534371712
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.6139932412161587,
+        "ci": [
+          0.5029450767319871,
+          0.711228688677224
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.6465701998245544,
+        "ci": [
+          0.5103820300822924,
+          0.7696515285947337
+        ]
+      }
+    },
+    "claude_3_5_sonnet_20241022_inspect": {
+      "n_cells": 140,
+      "n_native_cells": 81,
+      "native_cell_share": 0.5785714285714286,
+      "n_families": 60,
+      "n_native_families": 33,
+      "binary_rho": {
+        "estimate": 0.6268829275918605,
+        "ci": [
+          0.46926151879135414,
+          0.7843070972967041
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.6564466018124543,
+        "ci": [
+          0.5396927692996212,
+          0.75247851649387
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.6695329783182089,
+        "ci": [
+          0.46822179709041395,
+          0.8832305826838823
+        ]
+      }
+    },
+    "o1_inspect": {
+      "n_cells": 157,
+      "n_native_cells": 90,
+      "native_cell_share": 0.5732484076433121,
+      "n_families": 69,
+      "n_native_families": 35,
+      "binary_rho": {
+        "estimate": 0.554028148243158,
+        "ci": [
+          0.41995203229067574,
+          0.7048884112408007
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.5670272004439387,
+        "ci": [
+          0.4584896670030122,
+          0.6871598858203309
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.5538416985320065,
+        "ci": [
+          0.3818498929296028,
+          0.7583226015545074
+        ]
+      }
+    },
+    "claude_3_7_sonnet_inspect": {
+      "n_cells": 152,
+      "n_native_cells": 89,
+      "native_cell_share": 0.5855263157894737,
+      "n_families": 66,
+      "n_native_families": 34,
+      "binary_rho": {
+        "estimate": 0.6937910183503331,
+        "ci": [
+          0.4227148745436523,
+          1.04116683876645
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.6644656383191868,
+        "ci": [
+          0.5191947046293621,
+          0.7780328858788685
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.6041852533599822,
+        "ci": [
+          0.25649760845129466,
+          1.1724208264917606
+        ]
+      }
+    },
+    "o3_inspect": {
+      "n_cells": 155,
+      "n_native_cells": 90,
+      "native_cell_share": 0.5806451612903226,
+      "n_families": 68,
+      "n_native_families": 35,
+      "binary_rho": {
+        "estimate": 0.6236352968968573,
+        "ci": [
+          0.40262747306709756,
+          0.9270143960354867
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.6168219560409406,
+        "ci": [
+          0.48623252645477305,
+          0.7496469330735873
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.3550738325343818,
+        "ci": [
+          0.16094932907020068,
+          0.6908740425800747
+        ]
+      }
+    },
+    "gpt_5_2025_08_07_inspect": {
+      "n_cells": 157,
+      "n_native_cells": 90,
+      "native_cell_share": 0.5732484076433121,
+      "n_families": 69,
+      "n_native_families": 35,
+      "binary_rho": {
+        "estimate": 0.696627523224331,
+        "ci": [
+          0.5351150341599351,
+          0.892454422216926
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.7123083691872337,
+        "ci": [
+          0.6215506207488365,
+          0.8011489049904071
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.6495818262344085,
+        "ci": [
+          0.39233836314185305,
+          0.9886099424536652
+        ]
+      }
+    },
+    "claude_4_opus_inspect": {
+      "n_cells": 157,
+      "n_native_cells": 90,
+      "native_cell_share": 0.5732484076433121,
+      "n_families": 69,
+      "n_native_families": 35,
+      "binary_rho": {
+        "estimate": 0.5878184971227703,
+        "ci": [
+          0.392517626437565,
+          0.8215939803509631
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.637814750064259,
+        "ci": [
+          0.5103897776146515,
+          0.739100554582797
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.5397204904963975,
+        "ci": [
+          0.25367138005172324,
+          1.009800262258662
+        ]
+      }
+    },
+    "claude_4_1_opus_inspect": {
+      "n_cells": 156,
+      "n_native_cells": 90,
+      "native_cell_share": 0.5769230769230769,
+      "n_families": 68,
+      "n_native_families": 35,
+      "binary_rho": {
+        "estimate": 0.6640877061632723,
+        "ci": [
+          0.4579689566975878,
+          0.9270687476832418
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.6837474583027405,
+        "ci": [
+          0.5682564765360713,
+          0.7774683501157416
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.6072865755790438,
+        "ci": [
+          0.2959244712626657,
+          1.0434348039844596
+        ]
+      }
+    },
+    "claude_opus_4_5_inspect": {
+      "n_cells": 157,
+      "n_native_cells": 90,
+      "native_cell_share": 0.5732484076433121,
+      "n_families": 69,
+      "n_native_families": 35,
+      "binary_rho": {
+        "estimate": 0.8411961135743743,
+        "ci": [
+          0.6243733373714532,
+          1.0955088555748196
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.8191130559840587,
+        "ci": [
+          0.719495615911901,
+          0.9003413170139313
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.8468997911937205,
+        "ci": [
+          0.4762966471620851,
+          1.35544827274956
+        ]
+      }
+    },
+    "gemini_3_pro": {
+      "n_cells": 157,
+      "n_native_cells": 90,
+      "native_cell_share": 0.5732484076433121,
+      "n_families": 69,
+      "n_native_families": 35,
+      "binary_rho": {
+        "estimate": 0.68526484300389,
+        "ci": [
+          0.4603339622428418,
+          0.9774410498986383
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.7182816420183817,
+        "ci": [
+          0.5841121095366126,
+          0.8312230824215515
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 1.0531117781199877,
+        "ci": [
+          0.5095846944239294,
+          1.745442915512882
+        ]
+      }
+    },
+    "claude_opus_4_6_inspect": {
+      "n_cells": 157,
+      "n_native_cells": 90,
+      "native_cell_share": 0.5732484076433121,
+      "n_families": 69,
+      "n_native_families": 35,
+      "binary_rho": {
+        "estimate": 0.7370331587327121,
+        "ci": [
+          0.5454817491151727,
+          0.9550707991457427
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.7790175223245549,
+        "ci": [
+          0.6784418436004911,
+          0.8679712946821138
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.7471272143820176,
+        "ci": [
+          0.3830184858229174,
+          1.224674177157648
+        ]
+      }
+    },
+    "gpt_5_1_codex_max_inspect": {
+      "n_cells": 157,
+      "n_native_cells": 90,
+      "native_cell_share": 0.5732484076433121,
+      "n_families": 69,
+      "n_native_families": 35,
+      "binary_rho": {
+        "estimate": 0.7218233084762178,
+        "ci": [
+          0.5341277685691306,
+          0.9694592498101202
+        ]
+      },
+      "continuous_icc": {
+        "estimate": 0.6825240075828863,
+        "ci": [
+          0.5693190622087818,
+          0.7844328123260551
+        ]
+      },
+      "native_binary_rho": {
+        "estimate": 0.6157808319085804,
+        "ci": [
+          0.29960157440070634,
+          1.0359199228723421
+        ]
+      }
+    }
+  }
+}

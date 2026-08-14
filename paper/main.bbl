@@ -1,0 +1,164 @@
+\begin{thebibliography}{23}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bernstein(1929)]{bernstein1929}
+Serge Bernstein.
+\newblock Sur les fonctions absolument monotones.
+\newblock \emph{Acta Mathematica}, 52\penalty0 (1):\penalty0 1--66, 1929.
+
+\bibitem[Brown et~al.(2024)Brown, Juravsky, Ehrlich, Clark, Le, R\'{e}, and
+  Mirhoseini]{brown2024monkeys}
+Bradley Brown, Jordan Juravsky, Ryan Ehrlich, Ronald Clark, Quoc~V. Le,
+  Christopher R\'{e}, and Azalia Mirhoseini.
+\newblock Large language monkeys: Scaling inference compute with repeated
+  sampling.
+\newblock \emph{arXiv preprint arXiv:2407.21787}, 2024.
+
+\bibitem[Chen et~al.(2021)Chen, Tworek, Jun, Yuan, Pinto, Kaplan, Edwards,
+  Burda, Joseph, et~al.]{chen2021codex}
+Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Ponde de~Oliveira
+  Pinto, Jared Kaplan, Harri Edwards, Yuri Burda, Nicholas Joseph, et~al.
+\newblock Evaluating large language models trained on code.
+\newblock \emph{arXiv preprint arXiv:2107.03374}, 2021.
+
+\bibitem[Elbers and Ridder(1982)]{elbers1982identifiability}
+Chris Elbers and Geert Ridder.
+\newblock True and spurious duration dependence: The identifiability of the
+  proportional hazard model.
+\newblock \emph{The Review of Economic Studies}, 49\penalty0 (3):\penalty0
+  403--409, 1982.
+\newblock \doi{10.2307/2297364}.
+
+\bibitem[Hamilton(2026)]{hamilton2026petos}
+Fergus Hamilton.
+\newblock Peto's paradox and the future of {AI} agents, January 2026.
+\newblock URL
+  \url{https://gushamilton.github.io/lab/2026/01/23/petos-paradox-ai-agents/}.
+\newblock Accessed 2026-08-09.
+
+\bibitem[Heckman and Singer(1984{\natexlab{a}})]{heckman1984duration}
+James~J. Heckman and Burton Singer.
+\newblock A method for minimizing the impact of distributional assumptions in
+  econometric models for duration data.
+\newblock \emph{Econometrica}, 52\penalty0 (2):\penalty0 271--320,
+  1984{\natexlab{a}}.
+\newblock \doi{10.2307/1911491}.
+
+\bibitem[Heckman and Singer(1984{\natexlab{b}})]{heckman1984proportional}
+James~J. Heckman and Burton Singer.
+\newblock The identifiability of the proportional hazard model.
+\newblock \emph{The Review of Economic Studies}, 51\penalty0 (2):\penalty0
+  231--241, 1984{\natexlab{b}}.
+\newblock \doi{10.2307/2297689}.
+
+\bibitem[Hougaard(1986)]{hougaard1986}
+Philip Hougaard.
+\newblock Survival models for heterogeneous populations derived from stable
+  distributions.
+\newblock \emph{Biometrika}, 73\penalty0 (2):\penalty0 387--396, 1986.
+\newblock \doi{10.1093/biomet/73.2.387}.
+
+\bibitem[Kwa et~al.(2025)Kwa, West, Becker, Deng, Garcia, Hasin, Jawhar,
+  Kinniment, Rush, Von~Arx, et~al.]{kwa2025horizon}
+Thomas Kwa, Ben West, Joel Becker, Amy Deng, Katharyn Garcia, Max Hasin, Sami
+  Jawhar, Megan Kinniment, Nate Rush, Sydney Von~Arx, et~al.
+\newblock Measuring {AI} ability to complete long software tasks.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2025.
+
+\bibitem[{Laude Institute}(2025)]{terminalbench2025logs}
+{Laude Institute}.
+\newblock Terminal-bench experiments: Official run logs.
+\newblock \url{https://github.com/laude-institute/terminal-bench-leaderboard},
+  2025.
+\newblock Accessed 2026-08-09.
+
+\bibitem[{METR}(2026{\natexlab{a}})]{metr2026repository}
+{METR}.
+\newblock {METR} time horizon analysis: Public analysis code and data.
+\newblock GitHub repository, 2026{\natexlab{a}}.
+\newblock URL \url{https://github.com/METR/eval-analysis-public}.
+\newblock Time Horizon 1.1 release; accessed 2026-08-09.
+
+\bibitem[{METR}(2026{\natexlab{b}})]{metr2026th11}
+{METR}.
+\newblock Time horizon 1.1, January 2026{\natexlab{b}}.
+\newblock URL \url{https://metr.org/blog/2026-1-29-time-horizon-1-1/}.
+\newblock Accessed 2026-08-09.
+
+\bibitem[Ord(2025)]{ord2025halflife}
+Toby Ord.
+\newblock Is there a half-life for the success rates of {AI} agents?
+\newblock \emph{arXiv preprint arXiv:2505.05115}, 2025.
+
+\bibitem[Peng et~al.(2026)Peng, Lyu, Dong, Dong, and Lin]{peng2026residual}
+Chao Peng, Zhiheng Lyu, Peijie Dong, Hande Dong, and Qiang Lin.
+\newblock Benchmarking the residual: What long-horizon evaluations add beyond
+  matched short-task performance.
+\newblock \emph{arXiv preprint arXiv:2607.27283}, 2026.
+
+\bibitem[Pollard(1946)]{pollard1946}
+Harry Pollard.
+\newblock The representation of $e^{-x^\lambda}$ as a laplace integral.
+\newblock \emph{Bulletin of the American Mathematical Society}, 52\penalty0
+  (10):\penalty0 908--910, 1946.
+\newblock \doi{10.1090/S0002-9904-1946-08672-3}.
+
+\bibitem[Rein et~al.(2025)Rein, Becker, Deng, Nix, Canal, O'Connel, Arnott,
+  Bloom, Broadley, Garcia, et~al.]{rein2025hcast}
+David Rein, Joel Becker, Amy Deng, Seraphina Nix, Chris Canal, Daniel O'Connel,
+  Pip Arnott, Ryan Bloom, Thomas Broadley, Katharyn Garcia, et~al.
+\newblock {HCAST}: Human-calibrated autonomy software tasks.
+\newblock \emph{arXiv preprint arXiv:2503.17354}, 2025.
+
+\bibitem[Schaeffer et~al.(2025)Schaeffer, Kazdan, Hughes, Juravsky, Price,
+  Lynch, Jones, Kirk, Mirhoseini, and Koyejo]{schaeffer2025powerlaws}
+Rylan Schaeffer, Joshua Kazdan, John Hughes, Jordan Juravsky, Sara Price,
+  Aengus Lynch, Erik Jones, Robert Kirk, Azalia Mirhoseini, and Sanmi Koyejo.
+\newblock How do large language monkeys get their power (laws)?
+\newblock \emph{arXiv preprint arXiv:2502.17578}, 2025.
+
+\bibitem[Shohat and Tamarkin(1943)]{shohat1943moments}
+James~A. Shohat and Jacob~D. Tamarkin.
+\newblock \emph{The Problem of Moments}, volume~1 of \emph{Mathematical
+  Surveys}.
+\newblock American Mathematical Society, New York, 1943.
+
+\bibitem[Spearman(1910)]{spearman1910}
+Charles Spearman.
+\newblock Correlation calculated from faulty data.
+\newblock \emph{British Journal of Psychology}, 3\penalty0 (3):\penalty0
+  271--295, 1910.
+\newblock \doi{10.1111/j.2044-8295.1910.tb00206.x}.
+
+\bibitem[Tarone(1979)]{tarone1979}
+Robert~E. Tarone.
+\newblock Testing the goodness of fit of the binomial distribution.
+\newblock \emph{Biometrika}, 66\penalty0 (3):\penalty0 585--590, 1979.
+\newblock \doi{10.1093/biomet/66.3.585}.
+
+\bibitem[Vaupel and Yashin(1985)]{vaupel1985ruses}
+James~W. Vaupel and Anatoli~I. Yashin.
+\newblock Heterogeneity's ruses: Some surprising effects of selection on
+  population dynamics.
+\newblock \emph{The American Statistician}, 39\penalty0 (3):\penalty0 176--185,
+  1985.
+\newblock \doi{10.1080/00031305.1985.10479424}.
+
+\bibitem[Vaupel et~al.(1979)Vaupel, Manton, and Stallard]{vaupel1979frailty}
+James~W. Vaupel, Kenneth~G. Manton, and Eric Stallard.
+\newblock The impact of heterogeneity in individual frailty on the dynamics of
+  mortality.
+\newblock \emph{Demography}, 16\penalty0 (3):\penalty0 439--454, 1979.
+\newblock \doi{10.2307/2061224}.
+
+\bibitem[Widder(1941)]{widder1941}
+David~Vernon Widder.
+\newblock \emph{The Laplace Transform}, volume~6 of \emph{Princeton
+  Mathematical Series}.
+\newblock Princeton University Press, Princeton, NJ, 1941.
+
+\end{thebibliography}

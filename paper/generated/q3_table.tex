@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{Held-out half-cell prediction.  $\Delta_F$ and $\Delta_{EB}$ are
+log-score gains per attempt relative to homogeneous Weibull; brackets give
+paired 95\% task-family cluster intervals from 2,000 resamples.}
+\label{tab:q3-heldout}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrr}
+\toprule
+Model & Clusters & Weibull loss & $\Delta_F$ [95\% CI] & $\Delta_{EB}$ [95\% CI] \\
+\midrule
+GPT-4 (1106)       & 65 & .364 & .125 [.072, .183] & .134 [.077, .199] \\
+GPT-4 Turbo        & 65 & .317 & .104 [.030, .179] & .112 [.038, .194] \\
+Claude 3 Opus      & 61 & .398 & .110 [.046, .183] & .116 [.048, .189] \\
+Claude 3.5 (Jun.)  & 60 & .484 & .179 [.106, .243] & .186 [.116, .254] \\
+Claude 3.5 (Oct.)  & 60 & .510 & .225 [.154, .296] & .227 [.152, .298] \\
+o1                  & 69 & .442 & .154 [.105, .210] & .166 [.109, .226] \\
+Claude 3.7 Sonnet  & 66 & .454 & .234 [.129, .352] & .249 [.133, .383] \\
+o3                  & 68 & .364 & .155 [.088, .238] & .188 [.104, .285] \\
+GPT-5               & 69 & .418 & .220 [.159, .290] & .229 [.162, .308] \\
+Claude 4 Opus       & 69 & .413 & .223 [.136, .332] & .231 [.137, .351] \\
+Claude 4.1 Opus     & 68 & .424 & .208 [.136, .289] & .230 [.148, .332] \\
+Claude Opus 4.5     & 69 & .420 & .288 [.199, .393] & .299 [.206, .404] \\
+Gemini 3 Pro        & 69 & .370 & .185 [.123, .261] & .203 [.129, .293] \\
+Claude Opus 4.6     & 69 & .396 & .267 [.189, .363] & .276 [.199, .365] \\
+GPT-5.1 Codex Max   & 69 & .362 & .227 [.155, .312] & .229 [.146, .327] \\
+\bottomrule
+\end{tabular}
+\end{table}

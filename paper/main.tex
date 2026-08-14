@@ -1,0 +1,503 @@
+% =============================================================================
+% A Horizon Curve Is a Mean, Not a Mechanism
+% Preprint.
+%
+% Build: pdflatex main; bibtex main; pdflatex main; pdflatex main
+% =============================================================================
+\documentclass{article}
+
+% amsmath must precede newtxmath (loaded by premium.sty).
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,mathtools}
+\usepackage{graphicx}
+\usepackage{placeins}
+\usepackage{microtype}
+\usepackage{natbib}
+\usepackage{premium}
+\setcitestyle{authoryear,round}
+\hypersetup{
+  pdftitle={A Horizon Curve Is a Mean, Not a Mechanism: Repeated Runs Reveal Persistent Agent Failures},
+  pdfauthor={Atharva Parande},
+  pdfsubject={Identification of persistent versus re-rollable failure in AI-agent evaluations},
+  pdfkeywords={AI agents, time horizons, repeated runs, frailty, task heterogeneity, retry scaling, reliability}
+}
+
+\setlength{\textfloatsep}{14pt plus 2pt minus 3pt}
+\setlength{\floatsep}{12pt plus 2pt minus 3pt}
+\setlength{\intextsep}{12pt plus 2pt minus 3pt}
+\setlength{\abovecaptionskip}{8pt}
+\setlength{\belowcaptionskip}{0pt}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.80}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{assumption}{Assumption}
+\theoremstyle{premiumplain}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\given}{\,\middle|\,}
+\newcommand{\passk}[1]{\operatorname{pass@#1}}
+\newcommand{\failk}[1]{\operatorname{fail@#1}}
+
+\begin{document}
+\input{generated/core_macros}
+
+\premiumtitle
+  {A Horizon Curve Is a Mean, Not a Mechanism:\\
+   Repeated Runs Reveal Persistent Agent Failures}
+  {Atharva Parande$^{1,2}$}
+  {$^{1}$Noema Research Laboratory, Pune, India \quad
+   $^{2}$Department of Computer Science, MIT-ADT University\\
+   Preprint. Code and data:
+   \href{https://github.com/Atharva12081/horizon-curve-mean-not-mechanism}{github.com/Atharva12081/horizon-curve-mean-not-mechanism}.}
+  {}
+
+\begin{abstractbox}
+Agent time-horizon evaluations average success across tasks of different
+lengths. Treating the resulting curve's derivative as a within-run failure
+hazard confuses a cross-sectional mean with a mechanism: one binary outcome per
+task cannot separate attempt noise from persistent task difficulty. For the
+declining-hazard Weibull family used in recent horizon analyses, this ambiguity
+is exact through positive-stable frailty.
+
+Repeated identical runs supply the missing information. With $n$ attempts, the
+success count identifies the first $n$ moments of a task's latent success
+probability. Across repeated HCAST runs for \NumModels{} model--scaffold systems,
+mean persistence is \MeanRho{}, and task information learned from half the runs
+improves held-out prediction by \MeanHeldoutGain{} nats per attempt. An
+independent Terminal-Bench audit finds mean persistence \TerminalMeanRho{}
+across \TerminalSubmissions{} eligible submissions. Persistence materially
+changes retry value: the observed second-attempt gain is
+\MeanObservedSecondGain{}, versus \MeanIidSecondGain{} under fresh draws. Yet
+four repeats do not identify pass@50 or an asymptotic impossible-task fraction.
+Horizon reports should pair pass@1 with repeat persistence and identified
+near-term retry gains, while marking long-horizon extrapolations as
+assumption-dependent.
+\premiummeta{August 10, 2026}{Atharva Parande at
+  \href{mailto:atharvaparandeytl@gmail.com}{atharvaparandeytl@gmail.com}}
+\end{abstractbox}
+
+\section{Introduction}
+
+Agent time horizons reduce a large evaluation to a memorable number: the task
+length at which average success crosses a threshold. They are estimated from a
+cross-section of tasks with different human-equivalent lengths
+\citep{kwa2025horizon,rein2025hcast}. Recent analyses then go one step further,
+reading the fitted curve as a within-run survival law and its derivative as a
+failure hazard \citep{ord2025halflife,hamilton2026petos}. That step is tempting,
+but it asks a mean curve to supply a mechanism.
+
+The data do not contain within-run failure times. A task contributes a length
+and a terminal outcome. If long tasks fail more often, this can mean that every
+attempt accumulates risk over time. It can also mean that the long-task
+population contains more persistently difficult tasks. Both mechanisms produce
+the same pass@1 curve; they make sharply different predictions about whether a
+second attempt will help.
+
+Figure~\ref{fig:story} states the paper in one line. One run per task identifies
+the mean success curve. Repeated runs reveal whether outcomes re-roll or recur.
+That repeat structure determines retry value. The distinction is operational,
+not semantic: a fresh-draw extrapolation treats each failure as disposable,
+whereas persistent failures consume inference compute without moving the answer.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/story_schematic.pdf}
+  \caption{The identification problem and its remedy. \textbf{a,} A
+  cross-sectional horizon curve estimates only mean success at each task
+  length. \textbf{b,} The same mean is compatible with fresh draws or with
+  persistent task-specific success probabilities; repeated identical tasks
+  distinguish them. Filled squares denote successes. \textbf{c,} If $\rho$ is
+  repeat persistence, the gain from attempt two is exactly $1-\rho$ times the
+  fresh-draw prediction. This panel is a conceptual schematic; measured values
+  begin in Figure~\ref{fig:core-evidence}.}
+  \label{fig:story}
+\end{figure}
+
+The mathematical ingredients behind this argument are classical. Bernoulli
+mixtures identify moments; positive-stable frailty generates a stretched
+exponential; intraclass correlation measures repeat reliability; and Hausdorff
+moments constrain retry sequences \citep{hougaard1986,shohat1943moments,
+spearman1910}. The new claim is their consequence when the horizontal axis is
+an agent benchmark's task length rather than an observed survival time. That
+connection yields three testable conclusions: a fitted declining hazard is not
+mechanistically identified; repeated task outcomes recover the missing
+dispersion; and the same dispersion places an exact correction on the first
+retry.
+
+We test those conclusions on repeated HCAST runs spanning 15 contemporary
+models and on an independent Terminal-Bench run-log corpus. The result is not
+merely an in-sample variance estimate. Information from one half of a task's
+attempts predicts the other half, and outcomes from other models predict a
+target model before it is run. Persistent difficulty is therefore both large
+and prediction-relevant.
+
+Our central estimand is deliberately scoped. Persistence is a property of the
+evaluated model, scaffold, task distribution, and shared execution environment.
+It is not an intrinsic scalar attached to a model in every deployment. This
+scope is also the right one for the immediate engineering question: under the
+evaluated system, how much should an operator expect another full-task attempt
+to change the outcome?
+
+The answer is sharp for the first retry and intentionally modest beyond it.
+Four repeats identify four moments, not the full latent distribution. They do
+not point-identify pass@50, the mass of impossible tasks, or the asymptotic retry
+ceiling. We treat that limitation as a result rather than filling the tail with
+a preferred parametric curve.
+
+\section{Identification in Three Moves}
+\label{sec:identification}
+
+\subsection{One attempt identifies a mean, not a mechanism}
+
+Let task $i$ have length $T_i$ and a task-conditional attempt-success
+probability $p_i\in[0,1]$. Conditional on $p_i$, an attempt outcome satisfies
+$Y_i\sim\operatorname{Bernoulli}(p_i)$. With one attempt per task, the observed
+curve is
+\begin{equation}
+  m(T)=\Pr(Y=1\mid T)=\E[p\mid T].
+  \label{eq:mean}
+\end{equation}
+No higher moment of $p\mid T$ enters the likelihood. A homogeneous model with
+$p=m(T)$ and a heterogeneous population with the same conditional mean are
+therefore observationally equivalent.
+
+The exact ambiguity for the fitted Weibull family makes the point concrete. If
+$0<\kappa<1$, a positive $\kappa$-stable random variable $Z_\kappa$ exists such
+that
+\begin{equation}
+  \exp[-(T/\lambda)^\kappa]
+  =\E\!\left[\exp\{-Z_\kappa T/\lambda\}\right].
+  \label{eq:stable-equivalence}
+\end{equation}
+Thus the same declining aggregate curve is generated by constant
+task-specific hazards mixed through classical positive-stable frailty
+\citep{pollard1946,hougaard1986}. More generally, a Weibull baseline of shape
+$k_0$ mixed with stable frailty of index $\alpha$ identifies only the product
+$\kappa=k_0\alpha$. The within-run shape cannot be recovered from the aggregate
+curve alone.
+
+This does not prove that agent failures have constant hazards. It proves that
+the cross-section cannot decide. Reading the aggregate curve as a within-run
+hazard would additionally require prefix invariance: the first $t$ units of a
+length-$T$ task must behave like a complete length-$t$ task. Tasks of different
+lengths need not satisfy that invariance, and the benchmark does not test it.
+Independent benchmark-design work reaches a
+compatible conclusion from the measurement side, arguing that a genuine
+long-horizon effect must be identified against a baseline composed from matched
+short-task performance rather than read from the aggregate success curve
+\citep{peng2026residual}.
+
+\subsection{Repeated attempts identify finite moments}
+
+Suppose an identical task receives $n$ conditionally independent attempts and
+produces $K$ successes. Write $\mu_r(T)=\E[p^r\mid T]$ and $\mu_0=1$.
+
+\begin{theorem}[Finite-moment identification]
+For a cell with $n$ attempts,
+\begin{equation}
+\Pr(K=k\mid n,T)=\binom{n}{k}
+\sum_{j=0}^{n-k}\binom{n-k}{j}(-1)^j\mu_{k+j}(T).
+\label{eq:repeat-likelihood}
+\end{equation}
+The map from $(\mu_1,\ldots,\mu_n)$ to the distribution of $K$ is triangular
+and invertible. Hence $n$ attempts identify exactly the first $n$ moments of
+$p\mid T$.
+\end{theorem}
+
+This is the finite Hausdorff moment problem in a binomial-mixture
+parameterization \citep{shohat1943moments}. Its use here is diagnostic: it says
+precisely which retry quantities the evaluation contains and where
+extrapolation begins. In particular, two attempts identify $\Var(p\mid T)$ and
+the normalized persistence
+\begin{equation}
+  \rho(T)=\frac{\Var(p\mid T)}{m(T)[1-m(T)]}.
+  \label{eq:rho}
+\end{equation}
+At fixed $T$, $\rho=0$ means homogeneous attempt probabilities and $\rho=1$
+means a pure competent/incompetent task split. In practice we estimate the mean
+flexibly over continuous task length and use task families as uncertainty
+clusters.
+
+\subsection{Persistence fixes the value of the first retry}
+
+The first two moments give an exact, distribution-free law:
+\begin{equation}
+\underbrace{\passk{2}-\passk{1}}_{\text{gain from attempt 2}}
+=m(1-m)(1-\rho).
+\label{eq:first-retry}
+\end{equation}
+The homogeneous or fresh-draw prediction is $m(1-m)$; persistence multiplies it
+by $1-\rho$. For any $k$, Jensen's inequality also gives
+\begin{equation}
+  \passk{k}=1-\E[(1-p)^k]\leq 1-[1-m]^k,
+  \label{eq:jensen}
+\end{equation}
+so fresh-draw extrapolation is an upper bound whenever task probabilities vary.
+Equation~\eqref{eq:first-retry} is point-identified with two attempts. Higher
+$k$ values require higher moments, and the asymptotic ceiling
+$\Pr(p>0)$ is not identified by any finite repeat count.
+
+\section{Evaluation Design}
+\label{sec:design}
+
+We analyze repeated attempts on identical agent-evaluation tasks. The primary
+unit is a $(\text{model},\text{task})$ cell, and the analysis sample retains
+HCAST cells with at least four attempts. HCAST task definitions and human baselines
+follow \citet{rein2025hcast}; run records come from METR's public Time Horizon
+1.1 release \citep{metr2026th11,metr2026repository}. The 15 focal models each
+contribute 139--157 retained cells spanning 60--69 task-family clusters.
+
+\input{generated/data_summary.tex}
+
+The source and repeat restrictions are separate. Of 2,348 focal-model HCAST
+cells, 2,275 (\EligibleCellPercent{}) have at least four runs. The 73 excluded
+cells are shorter and have lower pooled success, so our numeric estimates apply
+to the repeated HCAST subset rather than every released cell. Removing
+disproportionately low-success cells works against, rather than creates,
+persistent dispersion.
+
+\paragraph{Primary estimator.}
+For each cell, $K_i(K_i-1)/[n_i(n_i-1)]$ is an unbiased estimator of $p_i^2$. We remove
+a leave-one-task-out isotonic estimate of $m(T_i)$ and normalize the remaining
+second moment by $m(T_i)[1-m(T_i)]$. The mean fit excludes the target task's own
+outcomes. We compare logistic, isotonic, and cross-validated spline means,
+audit direct calibration, and use a mean-free within-length-band permutation
+test as a backstop. Every confidence interval resamples whole task families,
+preserving near-duplicate dependence.
+
+\paragraph{Prediction test.}
+We split each cell's attempts into A and B halves. A homogeneous Weibull model,
+a gamma-frailty predictor, and a distribution-light empirical-Bayes predictor
+are fitted on A and scored on the complete B-half success count. Paired
+task-family bootstraps compare proper log and Brier scores. A separate
+cross-model predictor uses only exact-version outcomes from non-target models
+and excludes the held-out task family during calibration. It therefore uses
+zero target-model attempts.
+
+\paragraph{External audit.}
+We apply the same model-free persistence construction to official
+Terminal-Bench run logs \citep{terminalbench2025logs}. This dataset has no
+human-duration covariate, so it can replicate repeated-task persistence but not
+the horizon decomposition.
+
+\section{Persistent Difficulty Is Large and Predictive}
+\label{sec:results}
+
+Figure~\ref{fig:core-evidence} shows the two load-bearing empirical results.
+Across the 15 evaluated systems, the primary isotonic estimate averages
+\MeanRho{}. Every per-system 95\% task-family cluster interval has a positive
+lower endpoint. Logistic and spline mean curves give means 0.652 and 0.647;
+direct calibration and the mean-free permutation test rule out a misspecified
+length curve as the source of the result.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/core_evidence.pdf}
+  \caption{Persistent difficulty is large and predicts unseen attempts.
+  \textbf{a,} Repeat persistence after removing a leave-one-task-out isotonic
+  task-length mean. Bars are 95\% task-family cluster intervals; they are not
+  clipped to the parameter space. \textbf{b,} Held-out log-score gains over a
+  homogeneous Weibull predictor. Circles use half of the target cell's attempts;
+  squares use exact-version outcomes from other models and zero target-model
+  attempts. Both tests improve in all 15 systems.}
+  \label{fig:core-evidence}
+\end{figure}
+
+The held-out test establishes that the repeat signal is useful information, not
+an in-sample decomposition. A simple empirical-Bayes predictor based on half of
+a task's attempts improves log score by \MeanHeldoutGain{} nats per unseen
+attempt on average, with positive paired intervals in \HeldoutPositiveModels{}
+of 15 systems. Mean Brier score falls from \WeibullBrier{} to
+\EmpiricalBayesBrier{}. No particular frailty family is needed for this gain.
+
+Difficulty also transfers across models. Before the target model is run on a
+task, an exact-version cross-model predictor improves held-out log score by
+\MeanCrossGain{} nats per attempt, again with positive intervals in all 15
+systems. Combining cross-model information with a few target-system probes
+improves over cross-only prediction in 14 of 15 systems. Shared task difficulty
+is therefore a useful zero-attempt prior, while model--task interaction leaves
+additional value in direct probes.
+
+These estimates should not be summarized as ``model X intrinsically has
+persistence $\rho$.'' The estimand includes the scaffold, task distribution,
+scoring rule, and any repeat-shared environment. That evaluated-system scope is
+both the scientific boundary and the deployment quantity relevant to full-task
+retries.
+
+\section{Retry Value: Sharp Nearby, Unidentified Far Away}
+\label{sec:retry}
+
+The average fresh-draw gain from a second attempt is \MeanIidSecondGain{}. The
+repeat-identified gain is only \MeanObservedSecondGain{}, roughly one quarter
+as large. Figure~\ref{fig:retry} shows that every focal system lies below the
+fresh-draw line. This comparison requires no fitted frailty law; it is the
+first-retry identity in Equation~\eqref{eq:first-retry}.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/retry_identification.pdf}
+  \caption{What repeats identify, and what they do not. \textbf{a,} The
+  observed second-attempt gain is below the fresh-draw prediction in every
+  evaluated system. \textbf{b--c,} Two representative pass@$k$ curves. Points
+  at $k\leq4$ are identified by four moments; shaded regions are simultaneous
+  95\% confidence intervals for the nonparametric identified set. Dashed curves
+  are homogeneous extrapolations, not estimates. The broad tail is the result:
+  four repeats do not choose among sharply different pass@50 values.}
+  \label{fig:retry}
+\end{figure}
+
+For $k>4$, we solve the truncated Hausdorff moment problem instead of selecting
+a latent distribution. A 2,000-draw task-family bootstrap supplies a
+simultaneous max-$t$ tube for moments one through four; linear programs optimize
+tail functionals over distributions on $[0,1]$. At $\Pr(p\leq0.10)$, every
+lower endpoint is zero and upper endpoints range from \TailUpperMin{} to
+\TailUpperMax{}. For pass@50, lower endpoints range from
+\PassFiftyLowerMin{} to \PassFiftyLowerMax{} and every upper endpoint equals
+one. The data therefore do not identify an impossible-task atom, a release
+trend in near-impossible mass, or the asymptotic retry ceiling.
+
+This boundary changes the inference-compute claim. The evidence establishes
+that a naive fresh-draw model overstates the first retry, often substantially.
+It does not establish a particular pass@50 penalty. Large-$k$ conclusions must
+be presented as identified sets or as explicitly parametric sensitivity
+analyses.
+
+\section{Stress Tests and Independent Replication}
+\label{sec:robustness}
+
+The primary result survives the channels most likely to create spurious repeat
+agreement. On tasks whose released score is natively binary for every run, mean
+persistence is \NativeRho{}, and every interval remains positive. Temporal
+splits are available for \TemporalModels{} systems with attempts separated by
+more than 12 hours; all cross-window persistence ratios exceed the pre-specified
+0.70 threshold.
+Dropping recorded fatal runs moves any per-system estimate by at most
+\FatalMaxMove{}. Under a pure constant-hazard simulation, multiplicative length
+error with coefficient of variation three still cannot reproduce the primary
+mean persistence. Exact task-version matching changes cross-model levels but
+not the conclusion.
+
+Terminal-Bench provides a different task set and execution stack. Across
+\TerminalSubmissions{} eligible submissions, persistence averages
+\TerminalMeanRho{} and every task-bootstrap lower endpoint is positive
+(Figure~\ref{fig:replication}). Because public logs do not consistently verify
+distinct seeds, temperatures, or randomized task state, we call this a
+qualified replication of operational repeat persistence. It is not a
+replication of the horizon decomposition.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.84\linewidth]{figures/terminal_replication.pdf}
+  \caption{Qualified replication on Terminal-Bench. Each point is an eligible
+  leaderboard submission with 65--80 tasks receiving at least three scored
+  trials; bars are 95\% task-bootstrap intervals. Submission identifiers are
+  suppressed because the target is the repeated-task phenomenon, not a model
+  ranking.}
+  \label{fig:replication}
+\end{figure}
+
+No robustness check converts $\rho$ into a pure model trait. Shared container
+state, cached resources, or a common API window can contribute repeat
+correlation. If $\tau$ is shared-state correlation and $\rho_{\rm comp}$ is a
+competence component, then
+\begin{equation}
+  \widehat\rho=\rho_{\rm comp}+\tau(1-\rho_{\rm comp}).
+  \label{eq:shared-state}
+\end{equation}
+Such correlation changes attribution but not the operator's full-retry
+forecast: total observed persistence is exactly what determines whether another
+attempt under the same system changes the outcome.
+
+\section{What Evaluations Should Report}
+\label{sec:reporting}
+
+The conventional $T_{50}$ remains a valid summary of the mean curve. It should
+be paired with quantities that describe repeatability:
+\begin{equation}
+  \bigl(T_{50},\ \rho,\ R_2,\ R_4\bigr),
+  \qquad
+  R_k=\frac{T_{50}^{@k}}{T_{50}^{@1}}.
+  \label{eq:reporting-tuple}
+\end{equation}
+Here $T_{50}^{@k}$ is the task length at which pass@$k$ crosses one half. The
+tuple separates average capability from capability purchasable through repeated
+full-task attempts. Reports should also state the task distribution, scaffold,
+scoring rule, and repeat protocol that define $\rho$.
+
+Two repeats suffice in principle to identify persistence and the first-retry
+law; four provide useful redundancy and identify pass@4. Large-$k$ tail design
+is different. In a prospective calculation on the complete 157-task o1 grid,
+increasing repeats from four to sixteen barely changes expected nonparametric
+max-$t$ tail widths at fixed task breadth, even though oracle-moment widths
+shrink. Broader independent task-family coverage is therefore at least as
+important as deeper repetition when the target is pass@50 rather than the first
+retry. Full design curves appear in Appendix~\ref{app:tail-design}.
+
+Oracle pass@$k$ also assumes that correctness is recognized. A real best-of-$n$
+pipeline additionally depends on verifier false positives and false negatives.
+Whole-task persistence cannot identify the value of rollback, which depends on
+where within a trajectory difficulty is concentrated. Those questions require
+verifier experiments and step-level intervention logs; they should not be
+inferred from the horizon curve.
+
+\section{Discussion}
+
+The central theoretical observations are deliberately modest. Bernoulli
+mixtures, positive-stable frailty, moment sequences, and test--retest
+reliability are not new. The contribution is to connect them into an
+identification audit for modern agent evaluation and to show that the missing
+quantity is large across contemporary systems. A cross-sectional horizon is a
+mean; repeats identify persistence; persistence predicts unseen attempts; and
+that persistence corrects retry value. The independent benchmark audit and
+cross-model zero-shot prediction are empirical evidence for the connection,
+not new names for classical mathematics.
+
+Three limitations bound the claim. First, no within-run failure time is
+observed, so we make no preferred claim about the individual hazard shape.
+Parametric frailty families can decompose aggregate shape, but their absolute
+answers differ and remain sensitivity analyses. Second, the estimates apply to
+the evaluated systems and repeated HCAST subset; models share tasks, so the 15
+per-system estimates are not independent replications. Third, four repeats
+leave the far retry tail unresolved. None of these boundaries weakens the exact
+first-retry result.
+
+The analysis also suggests a more efficient evaluation workflow. Shared task
+difficulty can initialize a new system's task-level prior; a few direct probes
+then learn its interaction-specific residual. This is a testable design
+proposal, not a claim that other models' failures are immutable. Changing the
+scaffold, tools, verifier, or task decomposition may reduce persistence, and a
+repeat-aware benchmark can measure whether it did.
+
+\section{Conclusion}
+
+An aggregate horizon curve is a mean, not a mechanism. One outcome per task
+cannot tell whether failures re-roll or recur. Repeated identical tasks provide
+the missing moments, and in the evaluated systems they reveal substantial,
+prediction-relevant persistence. That persistence makes the first retry far
+less valuable than a fresh-draw extrapolation suggests. The far tail remains
+unidentified, so the responsible conclusion is local and strong: report repeat
+persistence beside the horizon, use it to correct near-term retry forecasts,
+and label large-$k$ claims by the assumptions that create them.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\begingroup
+\small
+\setlength{\parskip}{0.48\baselineskip plus 1.5pt minus 0.8pt}
+\input{appendix}
+\endgroup
+
+\end{document}

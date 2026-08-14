@@ -1,0 +1,388 @@
+\section{Extended Identification Results}
+\label{app:theory}
+
+This appendix collects the classical theory supporting the three-step argument
+in the main text. We display it separately so that the narrative does not imply
+that standard results from frailty or moment theory are new.
+
+\subsection{First-moment non-identification}
+
+\begin{proposition}[First-moment identification]
+With one binary attempt per task and covariate $T$, the observed distribution
+identifies $m(T)=\E[p\mid T]$ and no higher moment of $p\mid T$.
+\end{proposition}
+
+Integrating a Bernoulli likelihood over any distribution of $p\mid T$ produces
+a Bernoulli observation with probability $m(T)$. An explicit continuum makes
+the missing degree of freedom visible. For any $\rho\in[0,1]$, define
+\begin{equation}
+p\mid T =
+\begin{cases}
+1,    & \text{with probability }\rho m(T),\\
+0,    & \text{with probability }\rho[1-m(T)],\\
+m(T), & \text{with probability }1-\rho.
+\end{cases}
+\label{eq:continuum}
+\end{equation}
+Every member has the same conditional mean and
+$\Var(p\mid T)=\rho m(T)[1-m(T)]$. The same curve therefore spans homogeneous
+attempts and a pure task-competence frontier.
+
+Not every decreasing curve is a mixture of constant hazards. By the
+Hausdorff--Bernstein--Widder theorem \citep{bernstein1929,widder1941}, a
+representation
+\begin{equation}
+S(T)=\int_0^\infty e^{-zT}\,\mathrm{d}G(z)
+\end{equation}
+exists if and only if $S(0)=1$ and $S$ is completely monotone. This is stronger
+than monotonicity, but it holds for the declining-hazard Weibull family used in
+the motivating horizon analyses.
+
+\subsection{Positive-stable frailty and aggregate shape}
+
+\begin{proposition}[Exact Weibull--frailty equivalence]
+For $0<\kappa<1$, a positive $\kappa$-stable random variable $Z_\kappa$ exists
+such that
+\begin{equation}
+\exp[-(T/\lambda)^\kappa]
+=\E\!\left[\exp\{-Z_\kappa T/\lambda\}\right].
+\end{equation}
+Consequently, the declining-hazard Weibull curve is exactly a mixture of
+constant task-specific hazards.
+\end{proposition}
+
+The representation is classical \citep{pollard1946,hougaard1986}. With a
+within-run Weibull baseline of shape $k_0$ and positive-stable frailty of index
+$\alpha$,
+\begin{equation}
+\E\!\left[\exp\{-Z(T/\lambda)^{k_0}\}\right]
+=\exp[-(T/\lambda)^{k_0\alpha}].
+\label{eq:stable-confounding-app}
+\end{equation}
+Only $\kappa=k_0\alpha$ is identified from the aggregate curve. For
+$\alpha<1$, the stable frailty has infinite mean, so the equivalence is exact
+but substantively heavy-tailed.
+
+\begin{proposition}[Frailty-robust local shape bound]
+Under proportional frailty, the population local log-hazard slope is no greater
+than the individual slope:
+\begin{equation}
+t\,\bar h'(t)/\bar h(t)\leq t\,h_0'(t)/h_0(t).
+\end{equation}
+When both hazards are globally Weibull, $k_0\geq\kappa$.
+\end{proposition}
+
+If $\bar h(t)=h_0(t)\E[Z\mid T>t]$, the frailty-selection identity
+\citep{vaupel1979frailty,vaupel1985ruses} gives
+\begin{equation}
+\frac{\bar h'(t)}{\bar h(t)}
+=\frac{h_0'(t)}{h_0(t)}
+-h_0(t)\frac{\Var(Z\mid T>t)}{\E[Z\mid T>t]}.
+\end{equation}
+The inequality bounds the strongest possible within-run interpretation of an
+aggregate shape; it does not identify a preferred baseline shape.
+
+Mixed proportional-hazards models can be nonparametrically identified when an
+observed exogenous covariate enters the hazard multiplicatively and varies
+independently of duration \citep{elbers1982identifiability}. Task length here is
+the duration argument itself, not an excluded hazard shifter. Identification
+under more restrictive duration and mixing families
+\citep{heckman1984proportional,heckman1984duration} supplies assumptions rather
+than extracting information already present in the cross-section.
+
+\subsection{The full retry moment sequence}
+
+For $k\leq n$, the identified moments determine
+\begin{equation}
+\passk{k}=1-\E[(1-p)^k]
+=1-\sum_{j=0}^{k}\binom{k}{j}(-1)^j\mu_j.
+\label{eq:passk-moments-app}
+\end{equation}
+The unbiased pass@$k$ estimator commonly used in code generation
+\citep{chen2021codex} estimates this same moment functional. Our use of the
+identity is to distinguish a finite-moment estimand from a homogeneous
+extrapolation.
+
+Define the marginal gain from attempt $k$ by
+\begin{equation}
+\Delta_k=\passk{k}-\passk{k-1}=\E[p(1-p)^{k-1}].
+\end{equation}
+This is a Hausdorff moment sequence of the measure $p\,\mathrm{d}F$ in the
+variable $1-p$. Cauchy--Schwarz implies
+\begin{equation}
+\Delta_{k-1}\Delta_{k+1}\geq\Delta_k^2,
+\end{equation}
+so $\Delta_{k+1}/\Delta_k$ is nondecreasing. Heterogeneity lowers pass@$k$ at
+every $k$ but can make the marginal-gain sequence flatter in the tail.
+
+Repeated-sampling coverage can therefore occupy three asymptotic regimes. If
+$p\equiv m$, failure decays exponentially. If
+$f(p)\sim Cp^{a-1}$ as $p\downarrow0$ with no atom at zero, Watson's lemma gives
+\begin{equation}
+\failk{k}=\E[(1-p)^k]\sim C\Gamma(a)k^{-a}.
+\end{equation}
+An atom $\pi_0$ at zero instead gives a plateau
+$\failk{k}\to\pi_0$. The power-law link is known
+\citep{brown2024monkeys,schaeffer2025powerlaws}; finite repeated agent
+evaluations do not by themselves select among these regimes.
+
+\subsection{Verifier-limited selection and rollback}
+
+Pass@$k$ assumes an oracle recognizes every correct attempt. If a verifier has
+true-positive rate $s$, false-positive rate $f$, and accepts the first attempt
+it passes, then with $c=f/s$ the probability of eventually selecting a correct
+attempt is
+\begin{equation}
+g(p)=\frac{p}{p+c(1-p)}.
+\end{equation}
+For a useful verifier ($c<1$), $g$ is concave and
+$\E[g(p)]\leq g(\E[p])$. Heterogeneity therefore degrades best-of-$n$ in the
+same direction, while verifier error sets the asymptote.
+
+Whole-task persistence does not identify rollback value. A retry of one
+subtrajectory depends on whether persistent difficulty is concentrated in a
+bottleneck or distributed across the trajectory. Those configurations can have
+identical $m(T)$, $\rho$, and pass@$k$ but opposite rollback behavior.
+
+\section{Estimation and Falsification Protocol}
+\label{app:methods}
+
+\subsection{Flexible-mean persistence}
+
+For cell $i$, let
+\begin{equation}
+\widehat q_i=\frac{K_i(K_i-1)}{n_i(n_i-1)}
+\end{equation}
+estimate $p_i^2$, and let $\widehat m_i$ be a predictor of the conditional mean
+that excludes task $i$'s outcomes. The residual second-moment statistic is
+\begin{equation}
+u_i=\widehat q_i-2\widehat m_i(K_i/n_i)+\widehat m_i^2.
+\end{equation}
+Its conditional expectation is $(p_i-\widehat m_i)^2$. Mean
+misspecification is therefore observationally equivalent to persistence and is
+a falsification target, not a nuisance to ignore.
+
+We compare logistic, leave-one-task-out isotonic, and penalized spline mean
+curves. Direct decile calibration estimates the scale of any remaining mean
+error. A mean-free test conditions on total successes in narrow length bands
+and randomly reallocates them across fixed cell sizes. Bands with fewer than
+five outcomes of either class are excluded because their conditional
+randomization distribution has insufficient support.
+
+The normalized statistic is an intraclass correlation and the split-half
+design is a test--retest reliability calculation \citep{spearman1910}. The
+within-band randomization is related to classical binomial overdispersion tests
+\citep{tarone1979}. Task families, rather than individual task IDs, are the
+resampling unit throughout.
+
+\subsection{Stable-frailty sensitivity}
+
+Under positive-stable frailty with index $\alpha$,
+\begin{equation}
+m=\E[p]=e^{-u^\alpha},\qquad
+q=\E[p^2]=e^{-(2u)^\alpha}=m^{2^\alpha}.
+\end{equation}
+The repeated-run moment then yields
+\begin{equation}
+\widehat\alpha
+=\log_2\!\left(\frac{\log\widehat q}{\log\widehat m}\right),
+\qquad
+\widehat k_0=\widehat\kappa/\widehat\alpha.
+\label{eq:stable-estimator-app}
+\end{equation}
+We bootstrap families and propagate uncertainty jointly through
+$(\widehat m,\widehat q,\widehat\kappa)$. Because positive-stable and gamma
+frailty differ materially in the inferred $k_0$ level, this decomposition is a
+specification sensitivity, not the primary estimand.
+
+\subsection{Held-out prediction}
+
+Every cell's attempts are randomly split into halves. Population parameters are
+fit on A; the full B-half success count is scored under homogeneous exponential,
+homogeneous Weibull, gamma-frailty, and empirical-Bayes predictors. The latter
+uses only a shrunk A-half success rate. We average over 200 splits and compute
+paired 95\% task-family bootstrap intervals for score differences.
+
+For cross-model prediction, all non-target outcomes must match the exact
+\texttt{task\_version}. Calibration is five-fold by task family, and the target
+model contributes no outcomes from the held-out task or its near-duplicate
+family. Own-task and cross-model information are then combined in a separate
+predictor.
+
+\section{Complete Empirical Report}
+\label{app:complete-results}
+
+\subsection{Flexible mean curves and calibration}
+
+Mean persistence is 0.652 with a logistic mean, \MeanRho{} with the primary
+isotonic mean, and 0.647 with a penalized spline. The spline lies within 0.10 of
+the logistic estimate for all 15 systems; the isotonic estimate does so for 13.
+Reproducing the observed dispersion through mean error alone would require an
+RMS calibration error of 0.35, compared with a measured direct calibration error
+of 0.078 on average. The mean-free conditional permutation test rejects exchangeability
+at $p<0.01$ in a strict majority of informative bands for every system.
+
+\input{generated/model_table.tex}
+
+\subsection{Binarization, temporal separation, censoring, and length error}
+
+Using continuous benchmark scores gives mean ICC 0.647. Restricting to tasks
+whose released score is exactly zero or one for every run gives mean persistence
+\NativeRho{}, with every interval above zero.
+
+\input{generated/q4_table.tex}
+
+Six systems have at least 20 cells with first and last attempts separated by
+more than 12 hours. Their cross-to-within temporal persistence ratios range
+from 0.821 to 1.120 (mean 0.991), all above the pre-specified 0.70 threshold.
+Dropping fatal runs changes persistence by 0.011 on average and at most
+\FatalMaxMove{}. Under pure constant hazards, even lognormal task-length error
+with coefficient of variation three creates only 0.368--0.426 apparent
+persistence.
+
+\input{generated/q5_table.tex}
+
+\subsection{Held-out prediction by system}
+
+The empirical-Bayes predictor improves held-out log score over homogeneous
+Weibull by \MeanHeldoutGain{} nats per attempt on average; paired intervals are
+positive in all systems. The gamma-frailty gain is 0.194. Mean Brier score falls
+from \WeibullBrier{} under homogeneous Weibull to 0.078 under gamma frailty and
+\EmpiricalBayesBrier{} under empirical Bayes.
+
+\input{generated/q3_table.tex}
+
+The exact-version cross-model-only predictor improves held-out log score by
+\MeanCrossGain{} nats per attempt and lowers mean Brier score to 0.092. Combining
+cross-model outcomes with target-cell probes improves over cross-only prediction
+in 14 of 15 systems and over own-only empirical Bayes in 9 of 15.
+
+\input{generated/q3b_table.tex}
+
+\subsection{Selection and task versioning}
+
+The released 228 non-human tasks comprise 157 HCAST, 66 SWAA, and five RE-Bench
+tasks. Within the focal HCAST model--task cells, \EligibleCellPercent{} meet the
+four-repeat restriction. The 73 excluded cells have pooled success 0.119 versus
+0.550 among included cells and differ in family composition. Task versions
+change across models for 53 of 157 HCAST task IDs but never across attempts
+within a focal cell. Exact-version matching is therefore mandatory for every
+cross-model analysis.
+
+After exact-version control, the residual model--task persistence averages
+0.409 and every family-cluster lower endpoint remains positive. The cross-only
+held-out gain remains positive in all 15 systems and changes by only $-0.0104$
+nats per attempt relative to unmatched task IDs.
+
+\subsection{Shared-state sensitivity}
+
+Solving Equation~\eqref{eq:shared-state} gives
+\begin{equation}
+\rho_{\rm comp}=\frac{\widehat\rho-\tau}{1-\tau}.
+\end{equation}
+Observed repeat persistence is therefore an upper bound on a competence-only
+component. The table reports the implied component for representative nuisance
+correlations; it is an attribution sensitivity, not an adjustment supported by
+an estimated $\tau$.
+
+\input{generated/shared_state_sensitivity.tex}
+
+\section{Tail Bounds and Repeat-Budget Design}
+\label{app:tail-design}
+
+For each evaluated system, we estimate unbiased moments one through four. A
+2,000-draw task-family bootstrap yields a centered simultaneous max-$t$ tube.
+We optimize $\Pr(p\leq\epsilon)$ and pass@$k$ over distributions supported on a
+1,001-point grid in $[0,1]$, then validate every endpoint on a 5,001-point grid.
+Maximum disagreement is below $10^{-6}$. These are confidence intervals for the
+identified set, not posterior intervals around a chosen latent law.
+
+Every lower endpoint for $\Pr(p\leq\epsilon)$ is zero at
+$\epsilon\in\{0.01,0.05,0.10\}$. At $\epsilon=0.10$, upper endpoints span
+\TailUpperMin{}--\TailUpperMax{}. Every pass@50 upper endpoint is one; lower
+endpoints span \PassFiftyLowerMin{}--\PassFiftyLowerMax{}. Early and frontier
+near-zero-mass sets overlap, so the data do not resolve a release trend in an
+impossible or nearly impossible task fraction.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.88\linewidth]{figures/repeat_budget_design.pdf}
+  \caption{Prospective repeat-budget calculation on the complete 157-task o1
+  grid under its fitted continuous positive-stable law. Expected simultaneous
+  max-$t$ identified-set widths barely narrow from 4 to 16 attempts at fixed
+  task breadth, whereas widths computed from oracle moments narrow. This is
+  model-based design guidance, not an empirical identified-set claim.}
+  \label{fig:repeat-budget}
+\end{figure}
+
+Expected max-$t$ widths for $\Pr(p\leq0.10)$ are 0.616, 0.611, and 0.607 at 4,
+8, and 16 attempts; pass@50 widths are 0.548, 0.539, and 0.538. If the moments
+were known without sampling error, the corresponding widths would be
+0.194/0.099/0.080 and 0.271/0.056/0.025. At the present task breadth, noisy
+higher moments are the bottleneck.
+
+\section{Proof Details}
+\label{app:proofs}
+
+\subsection{Finite-moment identification}
+
+Expanding $(1-p)^{n-k}$ in
+$\binom{n}{k}\E[p^k(1-p)^{n-k}]$ gives
+Equation~\eqref{eq:repeat-likelihood}. Ordering count probabilities from $k=n$
+downward yields a triangular system: the $k=n$ equation contains only $\mu_n$,
+the $k=n-1$ equation adds $\mu_{n-1}$, and so on. Every diagonal coefficient is
+nonzero, so the first $n$ moments are identified. Exactness follows from the
+truncated Hausdorff moment problem: without additional restrictions,
+distributions sharing those moments can differ on higher moments and tail
+functionals.
+
+\subsection{First-retry law and Jensen bound}
+
+Since
+\begin{equation}
+\passk{2}=1-\E[(1-p)^2]=2m-\E[p^2]
+=2m-m^2-\Var(p),
+\end{equation}
+subtracting $m$ and using
+$\Var(p)=\rho m(1-m)$ gives Equation~\eqref{eq:first-retry}. For general $k$,
+the convexity of $(1-p)^k$ gives
+$\E[(1-p)^k]\geq(1-\E[p])^k$, which rearranges to
+Equation~\eqref{eq:jensen}.
+
+\subsection{Stable-frailty moment identity}
+
+For positive $\alpha$-stable $Z$ with Laplace transform
+$\E[e^{-sZ}]=e^{-s^\alpha}$ and $p=e^{-uZ}$,
+$\E[p^r]=e^{-(ru)^\alpha}$. Setting $r=1,2$ gives
+$q=m^{2^\alpha}$ and Equation~\eqref{eq:stable-estimator-app}.
+
+\subsection{Rejected two-point description}
+
+The two-node principal representation matching moments one through three
+reproduces the fourth moment to within 0.012 in every system. Nevertheless, the
+task-family bootstrap interval for the fourth-moment discrepancy excludes zero
+in 11 of 15 systems. Its atoms and weights are therefore only a compact
+approximation and receive no structural or retry interpretation.
+
+\section{Reproducibility and Claim Ledger}
+\label{app:repro}
+
+The values reported in the abstract and main text are computed by the analysis
+code, and every measured figure is drawn from the same computed outputs;
+Figure~\ref{fig:story} is the only exception and is labeled as a conceptual
+schematic. The accompanying release contains the analysis and figure code
+together with the summarized evaluation outputs it reads, so that the reported
+values and figures can be reproduced. It is available at
+\href{https://github.com/Atharva12081/horizon-curve-mean-not-mechanism}{github.com/Atharva12081/horizon-curve-mean-not-mechanism}.
+
+The claim ledger separates three levels of evidence. Point-identified claims
+cover the mean curve, finite moments through the repeat count, persistence, and
+the first-retry law. Model-assisted sensitivities cover the stable-frailty shape
+decomposition and repeat-budget simulation. Unidentified quantities include
+the within-run failure process, rollback value, an impossible-task atom, and
+the asymptotic retry ceiling. The manuscript does not promote a result across
+those boundaries.
+
+Generative AI tools were used to generate figures and maintain the analysis
+codebase. The author reviewed and approved the manuscript and is responsible
+for the analysis and conclusions.

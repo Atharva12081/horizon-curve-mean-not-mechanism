@@ -1,0 +1,46 @@
+% =============================================================================
+% noema_mark.tex -- the Noema Research Laboratory mark.
+%
+% This is the author's own logo file, used as issued:
+%   figures/noema_logo.png
+% cropped from Astrowaves-removebg-preview-Picsart-AiImageEnhancer.png to its
+% alpha bounding box (1000x1000 -> 642x418, aspect 1.536) so the artwork sits
+% on its own edges rather than inside a field of transparent padding. Nothing
+% about the artwork itself is redrawn or recoloured.
+%
+% The PNG carries a real alpha channel; pdflatex composites it correctly over
+% the tinted abstract panel, so no matte or background fill is needed.
+%
+%   \noemamark{<height>}    the mark alone, set to the given height
+%   \noemalockup[<size>]    mark + "Noema Research Laboratory" as one unit
+% =============================================================================
+\RequirePackage{graphicx}
+
+% Scratch length. A factor may multiply a length REGISTER but not a
+% number-plus-unit, so "1.9#1" with #1 = 8.2pt is invalid TeX; the size is
+% assigned to a register first and scaled there.
+\newlength{\noemamarkheight}
+
+% Height-driven, not width-driven: the mark has to optically match the cap
+% height of the type beside it, and only height controls that.
+\providecommand{\noemamark}[1]{%
+  \setlength{\noemamarkheight}{#1}%
+  \raisebox{-0.28\height}{%
+    \includegraphics[height=\noemamarkheight]{figures/noema_logo}}%
+}
+
+% The lockup used where the reference layout places a laboratory mark: the
+% symbol, a measured gap, then the name. Sized off one argument so the
+% proportion between mark and name never drifts. The mark is set at 1.9x the
+% type size because its visual mass sits in a band far shorter than its full
+% bounding box.
+\providecommand{\noemalockup}[1][11pt]{%
+  \setlength{\noemamarkheight}{#1}%
+  \setlength{\noemamarkheight}{1.9\noemamarkheight}%
+  \mbox{%
+    \raisebox{-0.28\height}{%
+      \includegraphics[height=\noemamarkheight]{figures/noema_logo}}%
+    \hspace{0.42em}%
+    \raisebox{0.02em}{\sffamily\bfseries\fontsize{#1}{#1}\selectfont
+      Noema Research Laboratory}}%
+}

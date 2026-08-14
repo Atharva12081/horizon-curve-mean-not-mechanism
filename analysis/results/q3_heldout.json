@@ -1,0 +1,1130 @@
+{
+  "quadrature_max_abs_logp_error": 4.973799150320701e-14,
+  "models": {
+    "gpt_4_1106_inspect": {
+      "n_cells": 147,
+      "n_families": 65,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.3635572473979282,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.10210334084219047,
+          "delta_vs_exponential_cluster_ci": [
+            0.02354233950739667,
+            0.18730804569206289
+          ],
+          "heldout_brier": 0.13973406337585376
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.46566058824011863,
+          "delta_logscore_vs_weibull": -0.10210334084219047,
+          "delta_logscore_cluster_ci": [
+            -0.18814970596247282,
+            -0.023010070013971377
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.17117058233461355
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.23839770058681994,
+          "delta_logscore_vs_weibull": 0.12515954681110825,
+          "delta_logscore_cluster_ci": [
+            0.07229394885168766,
+            0.18275347553459503
+          ],
+          "delta_logscore_vs_exponential": 0.22726288765329875,
+          "delta_vs_exponential_cluster_ci": [
+            0.12358319493191364,
+            0.33741741322217284
+          ],
+          "heldout_brier": 0.09012120456282542
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.22983039522154233,
+          "delta_logscore_vs_weibull": 0.13372685217638589,
+          "delta_logscore_cluster_ci": [
+            0.07686747038293325,
+            0.19858342565778309
+          ],
+          "delta_logscore_vs_exponential": 0.23583019301857633,
+          "delta_vs_exponential_cluster_ci": [
+            0.13922398773747519,
+            0.33950036137238004
+          ],
+          "heldout_brier": 0.08754404722890113
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 0.6459017729011478,
+        "median_frailty_phi": 1.1991213810349652,
+        "median_eb_concentration": 0.9158997526343704
+      }
+    },
+    "gpt_4_turbo_inspect": {
+      "n_cells": 147,
+      "n_families": 65,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.31689389158081144,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.09590833759636042,
+          "delta_vs_exponential_cluster_ci": [
+            0.019340796277979348,
+            0.1818661397234724
+          ],
+          "heldout_brier": 0.11651169839413485
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.4128022291771718,
+          "delta_logscore_vs_weibull": -0.09590833759636042,
+          "delta_logscore_cluster_ci": [
+            -0.17707540460331922,
+            -0.01730872938496442
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.14002679285506783
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.21257728987232707,
+          "delta_logscore_vs_weibull": 0.10431660170848435,
+          "delta_logscore_cluster_ci": [
+            0.02977246327035076,
+            0.17866542582856934
+          ],
+          "delta_logscore_vs_exponential": 0.2002249393048448,
+          "delta_vs_exponential_cluster_ci": [
+            0.08319072503383784,
+            0.3322382616853267
+          ],
+          "heldout_brier": 0.07462891455219979
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.20454490561531583,
+          "delta_logscore_vs_weibull": 0.11234898596549563,
+          "delta_logscore_cluster_ci": [
+            0.037969654301528884,
+            0.19361504989261163
+          ],
+          "delta_logscore_vs_exponential": 0.20825732356185606,
+          "delta_vs_exponential_cluster_ci": [
+            0.0909757284065821,
+            0.3358425552746759
+          ],
+          "heldout_brier": 0.0723553166119908
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 0.8145628306723127,
+        "median_frailty_phi": 1.2571286176801775,
+        "median_eb_concentration": 0.8678145859905246
+      }
+    },
+    "claude_3_opus_inspect": {
+      "n_cells": 140,
+      "n_families": 61,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.39810458322816406,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.19000744147404117,
+          "delta_vs_exponential_cluster_ci": [
+            0.061643454200587464,
+            0.3350864685314662
+          ],
+          "heldout_brier": 0.1539983178589882
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.5881120247022052,
+          "delta_logscore_vs_weibull": -0.19000744147404117,
+          "delta_logscore_cluster_ci": [
+            -0.3448629548828547,
+            -0.05906353745346478
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.20300701801109716
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.2885683794186588,
+          "delta_logscore_vs_weibull": 0.10953620380950525,
+          "delta_logscore_cluster_ci": [
+            0.04642493427203702,
+            0.1825826993407584
+          ],
+          "delta_logscore_vs_exponential": 0.2995436452835465,
+          "delta_vs_exponential_cluster_ci": [
+            0.16156688119048823,
+            0.46511352293218367
+          ],
+          "heldout_brier": 0.10814046892023435
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.282396136643074,
+          "delta_logscore_vs_weibull": 0.11570844658509002,
+          "delta_logscore_cluster_ci": [
+            0.048029502504944484,
+            0.1894998675001222
+          ],
+          "delta_logscore_vs_exponential": 0.3057158880591312,
+          "delta_vs_exponential_cluster_ci": [
+            0.16651570845934963,
+            0.4719827264659578
+          ],
+          "heldout_brier": 0.10628943519114024
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 0.4997739868754469,
+        "median_frailty_phi": 1.001377232861886,
+        "median_eb_concentration": 1.2092545077076742
+      }
+    },
+    "claude_3_5_sonnet_20240620_inspect": {
+      "n_cells": 139,
+      "n_families": 60,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.48374619997099405,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.2452331353144404,
+          "delta_vs_exponential_cluster_ci": [
+            0.09234273883685022,
+            0.4179696023752667
+          ],
+          "heldout_brier": 0.18442935306616898
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.7289793352854345,
+          "delta_logscore_vs_weibull": -0.2452331353144404,
+          "delta_logscore_cluster_ci": [
+            -0.4160898978200793,
+            -0.09145937777783388
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.22787800093607027
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.30493778322249127,
+          "delta_logscore_vs_weibull": 0.17880841674850276,
+          "delta_logscore_cluster_ci": [
+            0.10555325928636562,
+            0.2432845953667434
+          ],
+          "delta_logscore_vs_exponential": 0.42404155206294314,
+          "delta_vs_exponential_cluster_ci": [
+            0.2582427282932803,
+            0.6049748749426191
+          ],
+          "heldout_brier": 0.1077517390137705
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.2975860958056897,
+          "delta_logscore_vs_weibull": 0.18616010416530432,
+          "delta_logscore_cluster_ci": [
+            0.11555796880629779,
+            0.2542761319292616
+          ],
+          "delta_logscore_vs_exponential": 0.4313932394797447,
+          "delta_vs_exponential_cluster_ci": [
+            0.2579935235620747,
+            0.6146274824547291
+          ],
+          "heldout_brier": 0.10466675116940029
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 0.7172589965227248,
+        "median_frailty_phi": 2.0576241082018902,
+        "median_eb_concentration": 0.6992939322460001
+      }
+    },
+    "claude_3_5_sonnet_20241022_inspect": {
+      "n_cells": 140,
+      "n_families": 60,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.5098930237233861,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.22335528746861819,
+          "delta_vs_exponential_cluster_ci": [
+            0.057104882943759656,
+            0.4127153859881448
+          ],
+          "heldout_brier": 0.1928736884903806
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.7332483111920043,
+          "delta_logscore_vs_weibull": -0.22335528746861819,
+          "delta_logscore_cluster_ci": [
+            -0.42141049435361505,
+            -0.05539131471795457
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.22525367567549948
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.28530665155981677,
+          "delta_logscore_vs_weibull": 0.22458637216356928,
+          "delta_logscore_cluster_ci": [
+            0.15398413115346485,
+            0.2957329846664192
+          ],
+          "delta_logscore_vs_exponential": 0.4479416596321874,
+          "delta_vs_exponential_cluster_ci": [
+            0.24294651201773151,
+            0.6731777109968967
+          ],
+          "heldout_brier": 0.10862014238504976
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.2832105448977163,
+          "delta_logscore_vs_weibull": 0.22668247882566978,
+          "delta_logscore_cluster_ci": [
+            0.15150702222552737,
+            0.2984403728824237
+          ],
+          "delta_logscore_vs_exponential": 0.4500377662942879,
+          "delta_vs_exponential_cluster_ci": [
+            0.24417845953719214,
+            0.6906162444586024
+          ],
+          "heldout_brier": 0.10766988555990831
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 0.7751370629985909,
+        "median_frailty_phi": 2.369687399806828,
+        "median_eb_concentration": 0.7071671683914695
+      }
+    },
+    "o1_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.44165607674827295,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.0715275746842366,
+          "delta_vs_exponential_cluster_ci": [
+            -0.0020698898929785766,
+            0.15567242610908405
+          ],
+          "heldout_brier": 0.16078562342713332
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.5131836514325095,
+          "delta_logscore_vs_weibull": -0.0715275746842366,
+          "delta_logscore_cluster_ci": [
+            -0.15653174583546142,
+            0.006334282481887605
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.16659569201850627
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.28743088901106306,
+          "delta_logscore_vs_weibull": 0.1542251877372098,
+          "delta_logscore_cluster_ci": [
+            0.10462451553638295,
+            0.20993978378464753
+          ],
+          "delta_logscore_vs_exponential": 0.22575276242144643,
+          "delta_vs_exponential_cluster_ci": [
+            0.12598065454321802,
+            0.3373525214122349
+          ],
+          "heldout_brier": 0.10763100087209117
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.27610052215857867,
+          "delta_logscore_vs_weibull": 0.16555555458969415,
+          "delta_logscore_cluster_ci": [
+            0.10912103274569133,
+            0.22607557934490813
+          ],
+          "delta_logscore_vs_exponential": 0.23708312927393072,
+          "delta_vs_exponential_cluster_ci": [
+            0.1422493329040348,
+            0.34569193027494416
+          ],
+          "heldout_brier": 0.10306839564606197
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 0.9267779131411543,
+        "median_frailty_phi": 1.9802871151616115,
+        "median_eb_concentration": 0.8510072126027228
+      }
+    },
+    "claude_3_7_sonnet_inspect": {
+      "n_cells": 152,
+      "n_families": 66,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.4541798315385368,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.06404533148657558,
+          "delta_vs_exponential_cluster_ci": [
+            -0.020788827206957114,
+            0.15939734873249298
+          ],
+          "heldout_brier": 0.15707255776061016
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.5182251630251125,
+          "delta_logscore_vs_weibull": -0.06404533148657558,
+          "delta_logscore_cluster_ci": [
+            -0.1604068320390404,
+            0.017184682071558172
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.16469817165555672
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.21977312318024866,
+          "delta_logscore_vs_weibull": 0.2344067083582882,
+          "delta_logscore_cluster_ci": [
+            0.12860598371984144,
+            0.3521136772047931
+          ],
+          "delta_logscore_vs_exponential": 0.2984520398448638,
+          "delta_vs_exponential_cluster_ci": [
+            0.12405935852327289,
+            0.5086572147245532
+          ],
+          "heldout_brier": 0.07471485480842756
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.20544730506998934,
+          "delta_logscore_vs_weibull": 0.24873252646854754,
+          "delta_logscore_cluster_ci": [
+            0.13302287705898577,
+            0.3827261271390978
+          ],
+          "delta_logscore_vs_exponential": 0.31277785795512314,
+          "delta_vs_exponential_cluster_ci": [
+            0.1232663943026212,
+            0.542711756632802
+          ],
+          "heldout_brier": 0.06957424154456864
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 1.1651765322831882,
+        "median_frailty_phi": 3.793366615847561,
+        "median_eb_concentration": 0.4536150269042185
+      }
+    },
+    "o3_inspect": {
+      "n_cells": 155,
+      "n_families": 68,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.3640426601792292,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.009105107979231,
+          "delta_vs_exponential_cluster_ci": [
+            -0.014177960512482244,
+            0.038347168050621584
+          ],
+          "heldout_brier": 0.12177197045360777
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.3731477681584602,
+          "delta_logscore_vs_weibull": -0.009105107979231,
+          "delta_logscore_cluster_ci": [
+            -0.03833835553679426,
+            0.012530348370872869
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.12281230971427529
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.2087590597741582,
+          "delta_logscore_vs_weibull": 0.155283600405071,
+          "delta_logscore_cluster_ci": [
+            0.08848521608552132,
+            0.2376216752372032
+          ],
+          "delta_logscore_vs_exponential": 0.16438870838430197,
+          "delta_vs_exponential_cluster_ci": [
+            0.08490897209441885,
+            0.2637396709720351
+          ],
+          "heldout_brier": 0.07322595268234795
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.17565531780329222,
+          "delta_logscore_vs_weibull": 0.188387342375937,
+          "delta_logscore_cluster_ci": [
+            0.10404041298451953,
+            0.28505061379133956
+          ],
+          "delta_logscore_vs_exponential": 0.197492450355168,
+          "delta_vs_exponential_cluster_ci": [
+            0.10118921678984255,
+            0.3199463887161229
+          ],
+          "heldout_brier": 0.0639048734044615
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 1.2996076300646031,
+        "median_frailty_phi": 2.5048579830477804,
+        "median_eb_concentration": 0.562893135282347
+      }
+    },
+    "gpt_5_2025_08_07_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.4178238015841735,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.031063100689979313,
+          "delta_vs_exponential_cluster_ci": [
+            -0.0060797268597193935,
+            0.07705988786849567
+          ],
+          "heldout_brier": 0.1470988238827
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.4488869022741529,
+          "delta_logscore_vs_weibull": -0.031063100689979313,
+          "delta_logscore_cluster_ci": [
+            -0.07606253635091356,
+            0.00515289868042815
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.15371558757860318
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.1980360051385682,
+          "delta_logscore_vs_weibull": 0.21978779644560523,
+          "delta_logscore_cluster_ci": [
+            0.15936387298424537,
+            0.2898142768658737
+          ],
+          "delta_logscore_vs_exponential": 0.2508508971355845,
+          "delta_vs_exponential_cluster_ci": [
+            0.16375881320920813,
+            0.3524149936611635
+          ],
+          "heldout_brier": 0.06876835350697172
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.1888186884972227,
+          "delta_logscore_vs_weibull": 0.22900511308695082,
+          "delta_logscore_cluster_ci": [
+            0.16240862539543896,
+            0.3076404676962084
+          ],
+          "delta_logscore_vs_exponential": 0.26006821377693007,
+          "delta_vs_exponential_cluster_ci": [
+            0.1698833089138442,
+            0.36923859573200457
+          ],
+          "heldout_brier": 0.06555968074036787
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 1.2301447602738573,
+        "median_frailty_phi": 4.209150747047271,
+        "median_eb_concentration": 0.45816594235288666
+      }
+    },
+    "claude_4_opus_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.413037595437667,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.05251468557413325,
+          "delta_vs_exponential_cluster_ci": [
+            -0.015953756209158856,
+            0.13487681890709444
+          ],
+          "heldout_brier": 0.15144950831519738
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.4655522810118003,
+          "delta_logscore_vs_weibull": -0.05251468557413325,
+          "delta_logscore_cluster_ci": [
+            -0.13369068366374198,
+            0.01400257319867052
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.15525429015302633
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.19050413357136214,
+          "delta_logscore_vs_weibull": 0.22253346186630482,
+          "delta_logscore_cluster_ci": [
+            0.13624038919154705,
+            0.3318223462447859
+          ],
+          "delta_logscore_vs_exponential": 0.2750481474404381,
+          "delta_vs_exponential_cluster_ci": [
+            0.1446152080608086,
+            0.459181379031819
+          ],
+          "heldout_brier": 0.08136657251247606
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.18191412446315638,
+          "delta_logscore_vs_weibull": 0.2311234709745106,
+          "delta_logscore_cluster_ci": [
+            0.1365616421594398,
+            0.35085660267681
+          ],
+          "delta_logscore_vs_exponential": 0.2836381565486438,
+          "delta_vs_exponential_cluster_ci": [
+            0.15080441740460257,
+            0.48632876019002447
+          ],
+          "heldout_brier": 0.07783035850799673
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 1.0072548298154123,
+        "median_frailty_phi": 3.760297068595319,
+        "median_eb_concentration": 0.637466465689242
+      }
+    },
+    "claude_4_1_opus_inspect": {
+      "n_cells": 156,
+      "n_families": 68,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.42354996299328856,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.030588109819252775,
+          "delta_vs_exponential_cluster_ci": [
+            -0.018808292710350866,
+            0.08612700268234416
+          ],
+          "heldout_brier": 0.1416074936427663
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.45413807281254126,
+          "delta_logscore_vs_weibull": -0.030588109819252775,
+          "delta_logscore_cluster_ci": [
+            -0.0841007171298821,
+            0.017305277639357474
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.14410500061316525
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.2154763784981298,
+          "delta_logscore_vs_weibull": 0.20807358449515867,
+          "delta_logscore_cluster_ci": [
+            0.13642996894432416,
+            0.28856095766756473
+          ],
+          "delta_logscore_vs_exponential": 0.23866169431441142,
+          "delta_vs_exponential_cluster_ci": [
+            0.13337438964106793,
+            0.3684641578719545
+          ],
+          "heldout_brier": 0.07240288005222652
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.19313787867927434,
+          "delta_logscore_vs_weibull": 0.23041208431401417,
+          "delta_logscore_cluster_ci": [
+            0.148203142786414,
+            0.33162484138949067
+          ],
+          "delta_logscore_vs_exponential": 0.26100019413326697,
+          "delta_vs_exponential_cluster_ci": [
+            0.14266046366459662,
+            0.40541256707548373
+          ],
+          "heldout_brier": 0.06527425721568586
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 1.1446590618632126,
+        "median_frailty_phi": 3.5502349649551412,
+        "median_eb_concentration": 0.48072014427837584
+      }
+    },
+    "claude_opus_4_5_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.4195997108834249,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.028082892139069126,
+          "delta_vs_exponential_cluster_ci": [
+            -0.01493976733133615,
+            0.08044430086818466
+          ],
+          "heldout_brier": 0.1400608830774413
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.4476826030224941,
+          "delta_logscore_vs_weibull": -0.028082892139069126,
+          "delta_logscore_cluster_ci": [
+            -0.08250454671108773,
+            0.014859336894050643
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.14388862136412045
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.13203588316680698,
+          "delta_logscore_vs_weibull": 0.2875638277166179,
+          "delta_logscore_cluster_ci": [
+            0.1988408317600365,
+            0.393333825900053
+          ],
+          "delta_logscore_vs_exponential": 0.31564671985568704,
+          "delta_vs_exponential_cluster_ci": [
+            0.19566985779047086,
+            0.46109477010662164
+          ],
+          "heldout_brier": 0.037479020492057355
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.12050279371579663,
+          "delta_logscore_vs_weibull": 0.2990969171676283,
+          "delta_logscore_cluster_ci": [
+            0.2062282709208715,
+            0.4038655343962254
+          ],
+          "delta_logscore_vs_exponential": 0.32717980930669743,
+          "delta_vs_exponential_cluster_ci": [
+            0.20051973706079698,
+            0.4762997050537533
+          ],
+          "heldout_brier": 0.0349374726309251
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 1.801260786228167,
+        "median_frailty_phi": 12.113657049856268,
+        "median_eb_concentration": 0.21548300046539806
+      }
+    },
+    "gemini_3_pro": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.37043432143457683,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.011812145699891629,
+          "delta_vs_exponential_cluster_ci": [
+            -0.017549584183240187,
+            0.05477759621991841
+          ],
+          "heldout_brier": 0.12832831554314092
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.3822464671344685,
+          "delta_logscore_vs_weibull": -0.011812145699891629,
+          "delta_logscore_cluster_ci": [
+            -0.05198148543490742,
+            0.016982549246694605
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.13079173668621072
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.18583292117140274,
+          "delta_logscore_vs_weibull": 0.18460140026317418,
+          "delta_logscore_cluster_ci": [
+            0.12282374688748787,
+            0.2614369856471217
+          ],
+          "delta_logscore_vs_exponential": 0.19641354596306576,
+          "delta_vs_exponential_cluster_ci": [
+            0.11179882893236426,
+            0.3056445000271464
+          ],
+          "heldout_brier": 0.0671429108945579
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.16772854023148942,
+          "delta_logscore_vs_weibull": 0.2027057812030875,
+          "delta_logscore_cluster_ci": [
+            0.12902119736751444,
+            0.2931918111179451
+          ],
+          "delta_logscore_vs_exponential": 0.21451792690297908,
+          "delta_vs_exponential_cluster_ci": [
+            0.11992164590916261,
+            0.340037644287193
+          ],
+          "heldout_brier": 0.060279698274784
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 1.4596344509496146,
+        "median_frailty_phi": 3.671419013397032,
+        "median_eb_concentration": 0.48675066336935013
+      }
+    },
+    "claude_opus_4_6_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.3958628792768275,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.033320014494675386,
+          "delta_vs_exponential_cluster_ci": [
+            -0.01922814246968394,
+            0.09410255149219234
+          ],
+          "heldout_brier": 0.13764961793523084
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.42918289377150287,
+          "delta_logscore_vs_weibull": -0.033320014494675386,
+          "delta_logscore_cluster_ci": [
+            -0.09601414147272389,
+            0.015008342283759732
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.13994029394516552
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.1290674049827479,
+          "delta_logscore_vs_weibull": 0.26679547429407957,
+          "delta_logscore_cluster_ci": [
+            0.1888473636204385,
+            0.3628319086309861
+          ],
+          "delta_logscore_vs_exponential": 0.300115488788755,
+          "delta_vs_exponential_cluster_ci": [
+            0.18901941137776493,
+            0.44725265301188405
+          ],
+          "heldout_brier": 0.04715316415955228
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.12009096593120114,
+          "delta_logscore_vs_weibull": 0.2757719133456264,
+          "delta_logscore_cluster_ci": [
+            0.19905195327393543,
+            0.36451667134069843
+          ],
+          "delta_logscore_vs_exponential": 0.3090919278403017,
+          "delta_vs_exponential_cluster_ci": [
+            0.1990882569572269,
+            0.4461695400706277
+          ],
+          "heldout_brier": 0.04567601743145514
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 0.9608717849239024,
+        "median_frailty_phi": 10.24618765871754,
+        "median_eb_concentration": 0.34085039207981604
+      }
+    },
+    "gpt_5_1_codex_max_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.36174881687662525,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_exponential": 0.010513084327363286,
+          "delta_vs_exponential_cluster_ci": [
+            -0.011507641491991896,
+            0.03777417120318624
+          ],
+          "heldout_brier": 0.13229036392079688
+        },
+        "exponential": {
+          "heldout_logloss_per_attempt": 0.37226190120398855,
+          "delta_logscore_vs_weibull": -0.010513084327363286,
+          "delta_logscore_cluster_ci": [
+            -0.038402600091044854,
+            0.010757700570130454
+          ],
+          "delta_logscore_vs_exponential": 0.0,
+          "delta_vs_exponential_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "heldout_brier": 0.13607711316740528
+        },
+        "frailty": {
+          "heldout_logloss_per_attempt": 0.13459490022517398,
+          "delta_logscore_vs_weibull": 0.22715391665145127,
+          "delta_logscore_cluster_ci": [
+            0.15492420063939547,
+            0.31197283284543403
+          ],
+          "delta_logscore_vs_exponential": 0.23766700097881457,
+          "delta_vs_exponential_cluster_ci": [
+            0.153717959413107,
+            0.3389603834230366
+          ],
+          "heldout_brier": 0.05365288333216575
+        },
+        "empirical_bayes": {
+          "heldout_logloss_per_attempt": 0.13313385021516902,
+          "delta_logscore_vs_weibull": 0.22861496666145625,
+          "delta_logscore_cluster_ci": [
+            0.14624549059825454,
+            0.32705381274848355
+          ],
+          "delta_logscore_vs_exponential": 0.2391280509888196,
+          "delta_vs_exponential_cluster_ci": [
+            0.14617634468514126,
+            0.3564720337253814
+          ],
+          "heldout_brier": 0.051328002688771315
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "exponential_success": 0,
+        "frailty_success": 0,
+        "eb_success": 0
+      },
+      "fit_summary": {
+        "median_frailty_k0": 1.5245213001902784,
+        "median_frailty_phi": 4.920525401821125,
+        "median_eb_concentration": 0.43929928237618865
+      }
+    }
+  }
+}

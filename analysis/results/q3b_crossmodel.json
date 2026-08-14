@@ -1,0 +1,1355 @@
+{
+  "design": "five family folds; cross-only uses zero target-family attempts and only same-version task runs",
+  "models": {
+    "gpt_4_1106_inspect": {
+      "n_cells": 147,
+      "n_families": 65,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.36230955701639145,
+          "heldout_brier": 0.1396297878112653,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.13116790964574182,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.19636937656647444,
+            -0.07234756411742302
+          ],
+          "delta_logscore_vs_cross_only": -0.10160728554378454,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.15711226482831342,
+            -0.05051854286025763
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.2311416473706496,
+          "heldout_brier": 0.0878857566339461,
+          "delta_logscore_vs_weibull": 0.13116790964574182,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.07255443767653616,
+            0.19452309470798604
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.029560624101957315,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.006346224743615917,
+            0.07284775465126843
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.26070227147260694,
+          "heldout_brier": 0.10121060336580603,
+          "delta_logscore_vs_weibull": 0.10160728554378454,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.054953392455789764,
+            0.15805914025053172
+          ],
+          "delta_logscore_vs_own_only": -0.029560624101957315,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.07577545260917876,
+            0.00957513717816064
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.22409368237047367,
+          "heldout_brier": 0.08356359787702995,
+          "delta_logscore_vs_weibull": 0.13821587464591778,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.08619332629737443,
+            0.19432062501256694
+          ],
+          "delta_logscore_vs_own_only": 0.007047965000175917,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.010345971969736287,
+            0.02349492128027098
+          ],
+          "delta_logscore_vs_cross_only": 0.036608589102133236,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.012013636712106918,
+            0.06453591649283148
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "gpt_4_turbo_inspect": {
+      "n_cells": 147,
+      "n_families": 65,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.31833413015715906,
+          "heldout_brier": 0.11679928556766515,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.11409103760825566,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.19442135191856366,
+            -0.03894153375304927
+          ],
+          "delta_logscore_vs_cross_only": -0.10752046245951959,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.1747375928230869,
+            -0.042888352096322926
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.20424309254890338,
+          "heldout_brier": 0.07225160739735792,
+          "delta_logscore_vs_weibull": 0.11409103760825566,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.03696961214157907,
+            0.1968302880109971
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.0065705751487360785,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.027379269902055338,
+            0.045495767459301985
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.21081366769763943,
+          "heldout_brier": 0.07645664674644477,
+          "delta_logscore_vs_weibull": 0.10752046245951959,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.041183716798670014,
+            0.17308716297046847
+          ],
+          "delta_logscore_vs_own_only": -0.0065705751487360785,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.04518995255291736,
+            0.026169146644885462
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.193229445925056,
+          "heldout_brier": 0.06902725053032736,
+          "delta_logscore_vs_weibull": 0.12510468423210305,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.05612049463758425,
+            0.2003521363552013
+          ],
+          "delta_logscore_vs_own_only": 0.01101364662384738,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.013505032298106439,
+            0.03356802499025822
+          ],
+          "delta_logscore_vs_cross_only": 0.017584221772583463,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0014460797426871514,
+            0.03654672330266881
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "claude_3_opus_inspect": {
+      "n_cells": 140,
+      "n_families": 61,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.39882926495176524,
+          "heldout_brier": 0.15428904215951114,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.11482652910514506,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.19357606459649263,
+            -0.04827956528325359
+          ],
+          "delta_logscore_vs_cross_only": -0.13728117706218051,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.20747714955909477,
+            -0.07370498546766198
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.28400273584662017,
+          "heldout_brier": 0.1068903831434435,
+          "delta_logscore_vs_weibull": 0.11482652910514506,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0513806583379899,
+            0.18954122779687207
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": -0.022454647957035497,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.05739702126406436,
+            0.017134157579001233
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.26154808788958467,
+          "heldout_brier": 0.09864394935030982,
+          "delta_logscore_vs_weibull": 0.13728117706218051,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.07352713993929724,
+            0.20614475275110505
+          ],
+          "delta_logscore_vs_own_only": 0.022454647957035497,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.01842724304521473,
+            0.05556261009599656
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.25569636109458627,
+          "heldout_brier": 0.09563884508851828,
+          "delta_logscore_vs_weibull": 0.14313290385717894,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.08219059082248224,
+            0.21902923299848728
+          ],
+          "delta_logscore_vs_own_only": 0.028306374752033923,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            4.799618089065915e-05,
+            0.054152569428922485
+          ],
+          "delta_logscore_vs_cross_only": 0.0058517267949984315,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.006572569806664565,
+            0.019483723999762365
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "claude_3_5_sonnet_20240620_inspect": {
+      "n_cells": 139,
+      "n_families": 60,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.4839452963373697,
+          "heldout_brier": 0.18429595392209783,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.1885433004593223,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.25358656554722653,
+            -0.11773638007221561
+          ],
+          "delta_logscore_vs_cross_only": -0.18479479483203085,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.2539677851032709,
+            -0.11107312406529704
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.2954019958780474,
+          "heldout_brier": 0.10438919097602713,
+          "delta_logscore_vs_weibull": 0.1885433004593223,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.12025806212320779,
+            0.2603626628491328
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.0037485056272914675,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.0381044221422759,
+            0.05995559395743474
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.29915050150533884,
+          "heldout_brier": 0.11533109914973937,
+          "delta_logscore_vs_weibull": 0.18479479483203085,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.11056992949181611,
+            0.25339399029940096
+          ],
+          "delta_logscore_vs_own_only": -0.0037485056272914675,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.05727414660109681,
+            0.03921864932750442
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.25674112682848604,
+          "heldout_brier": 0.09782683347933989,
+          "delta_logscore_vs_weibull": 0.22720416950888372,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.157139161326155,
+            0.2924078638142954
+          ],
+          "delta_logscore_vs_own_only": 0.03866086904956139,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.020424932214487893,
+            0.05628579971852307
+          ],
+          "delta_logscore_vs_cross_only": 0.04240937467685286,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.012575651976826321,
+            0.09007564436136715
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "claude_3_5_sonnet_20241022_inspect": {
+      "n_cells": 140,
+      "n_families": 60,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.5078746256169858,
+          "heldout_brier": 0.19206418566706793,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.22586221721627764,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.2997642884647274,
+            -0.1534986597441144
+          ],
+          "delta_logscore_vs_cross_only": -0.20669309405791003,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.27953091278143216,
+            -0.1220966006340733
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.28201240840070824,
+          "heldout_brier": 0.10739619569519271,
+          "delta_logscore_vs_weibull": 0.22586221721627764,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.1525784264414648,
+            0.2987510556161805
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.019169123158367548,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.025316291839031054,
+            0.07206115911953924
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.30118153155907584,
+          "heldout_brier": 0.1166632537679092,
+          "delta_logscore_vs_weibull": 0.20669309405791003,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.12218052680502607,
+            0.2863155068793563
+          ],
+          "delta_logscore_vs_own_only": -0.019169123158367548,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.06699891135660598,
+            0.02379597831921788
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.2515447324691894,
+          "heldout_brier": 0.09903759554349827,
+          "delta_logscore_vs_weibull": 0.2563298931477965,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.1822719522284901,
+            0.3292570496307124
+          ],
+          "delta_logscore_vs_own_only": 0.03046767593151886,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.00924884831118245,
+            0.05253489614712434
+          ],
+          "delta_logscore_vs_cross_only": 0.0496367990898864,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.022528123163086392,
+            0.08307651363346985
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "o1_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.440660442848872,
+          "heldout_brier": 0.16040398800044728,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.16887935258529965,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.22534636303068473,
+            -0.11336427387870744
+          ],
+          "delta_logscore_vs_cross_only": -0.12824090756706466,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.175200596836814,
+            -0.08001923408034387
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.2717810902635723,
+          "heldout_brier": 0.1012876976993116,
+          "delta_logscore_vs_weibull": 0.16887935258529965,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.11091639131571278,
+            0.22704022112372702
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.040638445018234985,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.00019665868291933415,
+            0.08473250590970773
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.3124195352818072,
+          "heldout_brier": 0.1279918313480736,
+          "delta_logscore_vs_weibull": 0.12824090756706466,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.08362210285618281,
+            0.17391562314931044
+          ],
+          "delta_logscore_vs_own_only": -0.040638445018234985,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.08630543150870208,
+            0.0006876804581209419
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.2516252273898106,
+          "heldout_brier": 0.09781264025696106,
+          "delta_logscore_vs_weibull": 0.18903521545906135,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.13783741635613858,
+            0.2442608792060654
+          ],
+          "delta_logscore_vs_own_only": 0.0201558628737617,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0007836326252814147,
+            0.03868696026897283
+          ],
+          "delta_logscore_vs_cross_only": 0.060794307891996684,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.03304649465509005,
+            0.09455165935948327
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "claude_3_7_sonnet_inspect": {
+      "n_cells": 152,
+      "n_families": 66,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.45421654303549375,
+          "heldout_brier": 0.15708500408587137,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.25194461818923547,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.3809940318330202,
+            -0.1337648025929898
+          ],
+          "delta_logscore_vs_cross_only": -0.19497803504554065,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.2831372973372172,
+            -0.10225185598763763
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.20227192484625828,
+          "heldout_brier": 0.06824756847458631,
+          "delta_logscore_vs_weibull": 0.25194461818923547,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.14034539583285363,
+            0.3846707358838451
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.05696658314369481,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            3.3799270893614594e-05,
+            0.11585577854835759
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.25923850798995307,
+          "heldout_brier": 0.10966477563569116,
+          "delta_logscore_vs_weibull": 0.19497803504554065,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.10490850888396992,
+            0.28772207276807554
+          ],
+          "delta_logscore_vs_own_only": -0.05696658314369481,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.11794454674569547,
+            -0.0040969998713339
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.1811874434622114,
+          "heldout_brier": 0.06846867153168852,
+          "delta_logscore_vs_weibull": 0.2730290995732823,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.16420524549087775,
+            0.4012644390361225
+          ],
+          "delta_logscore_vs_own_only": 0.021084481384046887,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0028940736467072846,
+            0.038548751892978364
+          ],
+          "delta_logscore_vs_cross_only": 0.07805106452774169,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.03472353087678696,
+            0.12319758702087749
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "o3_inspect": {
+      "n_cells": 155,
+      "n_families": 68,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.3642362667340218,
+          "heldout_brier": 0.12166556975709857,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.18966246445363533,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.2873200197455922,
+            -0.11604639996438379
+          ],
+          "delta_logscore_vs_cross_only": -0.17654340656063724,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.25518785326701277,
+            -0.10705382122321054
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.17457380228038658,
+          "heldout_brier": 0.0633460025048004,
+          "delta_logscore_vs_weibull": 0.18966246445363533,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.11154195256251412,
+            0.29368566817119185
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.013119057892998037,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.030860440823334386,
+            0.0684364576207846
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.18769286017338457,
+          "heldout_brier": 0.06670305947879117,
+          "delta_logscore_vs_weibull": 0.17654340656063724,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.10854020359981227,
+            0.25779837528503147
+          ],
+          "delta_logscore_vs_own_only": -0.013119057892998037,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.06784842034527402,
+            0.03254045473389545
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.15488592173070323,
+          "heldout_brier": 0.058404517248263656,
+          "delta_logscore_vs_weibull": 0.20935034500331867,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.13602828345662277,
+            0.29994298382031187
+          ],
+          "delta_logscore_vs_own_only": 0.01968788054968334,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0008516656785660425,
+            0.03958213384319696
+          ],
+          "delta_logscore_vs_cross_only": 0.032806938442681385,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.004008371987277993,
+            0.07589865300336235
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "gpt_5_2025_08_07_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.4211886206486033,
+          "heldout_brier": 0.14829873424584009,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.22861217449430188,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.30750366577352634,
+            -0.15691618561399137
+          ],
+          "delta_logscore_vs_cross_only": -0.1761119400046213,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.26607072811981697,
+            -0.09198350575897764
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.19257644615430142,
+          "heldout_brier": 0.06673247609138956,
+          "delta_logscore_vs_weibull": 0.22861217449430188,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.1566449923532009,
+            0.30907930103833114
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.05250023448968053,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.005576695438391288,
+            0.11357986865714771
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.245076680643982,
+          "heldout_brier": 0.08285583496692756,
+          "delta_logscore_vs_weibull": 0.1761119400046213,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.08795388292860991,
+            0.26696787585965
+          ],
+          "delta_logscore_vs_own_only": -0.05250023448968053,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.1143869954806652,
+            -0.005950636035286002
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.1872694066818672,
+          "heldout_brier": 0.06368510050828129,
+          "delta_logscore_vs_weibull": 0.23391921396673615,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.1584013959901426,
+            0.32201754768133206
+          ],
+          "delta_logscore_vs_own_only": 0.00530703947243425,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.024110864031382705,
+            0.028215033526161924
+          ],
+          "delta_logscore_vs_cross_only": 0.05780727396211478,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.024218508168187727,
+            0.10297845067746383
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "claude_4_opus_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.4129272227727572,
+          "heldout_brier": 0.15140488521609125,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.23142350987630267,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.35486014094168467,
+            -0.1395623565460196
+          ],
+          "delta_logscore_vs_cross_only": -0.20026370305732163,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.2797839946744465,
+            -0.1325356235922132
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.18150371289645445,
+          "heldout_brier": 0.07771257277649105,
+          "delta_logscore_vs_weibull": 0.23142350987630267,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.14218573074893653,
+            0.35735793894101936
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.031159806818981048,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.01829476960443217,
+            0.08855372254511602
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.21266351971543546,
+          "heldout_brier": 0.1084422859176261,
+          "delta_logscore_vs_weibull": 0.20026370305732163,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.13497170992122862,
+            0.273173119754224
+          ],
+          "delta_logscore_vs_own_only": -0.031159806818981048,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.085813103422055,
+            0.018386087204755604
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.1589203309204405,
+          "heldout_brier": 0.07586092122399857,
+          "delta_logscore_vs_weibull": 0.2540068918523167,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.1675601756222873,
+            0.3584127096339254
+          ],
+          "delta_logscore_vs_own_only": 0.022583381976013967,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.00823450667723747,
+            0.03798803107368631
+          ],
+          "delta_logscore_vs_cross_only": 0.05374318879499501,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.017252652893675318,
+            0.09472263011817003
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "claude_4_1_opus_inspect": {
+      "n_cells": 156,
+      "n_families": 68,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.42466736990098586,
+          "heldout_brier": 0.1418559556365125,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.23125445392500432,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.32353615467400365,
+            -0.14822453703494476
+          ],
+          "delta_logscore_vs_cross_only": -0.1668365832746517,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.25021274095982643,
+            -0.09552669640872478
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.1934129159759815,
+          "heldout_brier": 0.06528694838398737,
+          "delta_logscore_vs_weibull": 0.23125445392500432,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.14336501183266173,
+            0.3305475216011279
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.06441787065035266,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.008911949712683267,
+            0.12990895538402533
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.2578307866263342,
+          "heldout_brier": 0.10738330503249376,
+          "delta_logscore_vs_weibull": 0.1668365832746517,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.09501301581455429,
+            0.24875454284556722
+          ],
+          "delta_logscore_vs_own_only": -0.06441787065035266,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.12821204564856972,
+            -0.008530478164759854
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.16941023862744561,
+          "heldout_brier": 0.06608980590114673,
+          "delta_logscore_vs_weibull": 0.2552571312735402,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.17296506201662096,
+            0.3514625567648925
+          ],
+          "delta_logscore_vs_own_only": 0.02400267734853589,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.006074563856365795,
+            0.04192169098640084
+          ],
+          "delta_logscore_vs_cross_only": 0.08842054799888853,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.04571540611877068,
+            0.1384705137902305
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "claude_opus_4_5_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.41993673478355914,
+          "heldout_brier": 0.14012457298626094,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.29888337583818786,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.40798913533716075,
+            -0.207198041008697
+          ],
+          "delta_logscore_vs_cross_only": -0.24949110306286199,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.3419130050992103,
+            -0.17710604899958302
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.12105335894537131,
+          "heldout_brier": 0.03493352062030235,
+          "delta_logscore_vs_weibull": 0.29888337583818786,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.20685234101889513,
+            0.3999682714012809
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.04939227277532585,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0040578509749081716,
+            0.1041415039380815
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.17044563172069718,
+          "heldout_brier": 0.06009451492004497,
+          "delta_logscore_vs_weibull": 0.24949110306286199,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.17463429990853596,
+            0.3379138530962115
+          ],
+          "delta_logscore_vs_own_only": -0.04939227277532585,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.1035313825431031,
+            -0.0033809238202499787
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.11844419590231221,
+          "heldout_brier": 0.03491771320196505,
+          "delta_logscore_vs_weibull": 0.30149253888124694,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.2164195902423664,
+            0.40445510530239215
+          ],
+          "delta_logscore_vs_own_only": 0.00260916304305909,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.01111476788626835,
+            0.016464962752914782
+          ],
+          "delta_logscore_vs_cross_only": 0.05200143581838495,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.011420559844647743,
+            0.09744384307884396
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "gemini_3_pro": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.36949365136574913,
+          "heldout_brier": 0.1278749666273761,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.2025654393486417,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.2838307185851983,
+            -0.1257654180468794
+          ],
+          "delta_logscore_vs_cross_only": -0.1540094724544703,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.22958607139832146,
+            -0.07832727164300109
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.1669282120171074,
+          "heldout_brier": 0.05986115681407839,
+          "delta_logscore_vs_weibull": 0.2025654393486417,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.12918425883297047,
+            0.29042609893081456
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.048555966894171416,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.003431284880608947,
+            0.12131800793607704
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.2154841789112788,
+          "heldout_brier": 0.07545791570771906,
+          "delta_logscore_vs_weibull": 0.1540094724544703,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.07911457620598741,
+            0.2280356054719443
+          ],
+          "delta_logscore_vs_own_only": -0.048555966894171416,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.12220443475338305,
+            0.0012045184940264963
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.15908454946268782,
+          "heldout_brier": 0.057889508725858844,
+          "delta_logscore_vs_weibull": 0.21040910190306128,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.13628891425487608,
+            0.303441784109874
+          ],
+          "delta_logscore_vs_own_only": 0.007843662554419591,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.01854155086280511,
+            0.026906797706990893
+          ],
+          "delta_logscore_vs_cross_only": 0.056399629448591,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.01824143538068989,
+            0.10622797326214241
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "claude_opus_4_6_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.39595213470175705,
+          "heldout_brier": 0.13778085188267725,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.2767756312193405,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.3701368408719563,
+            -0.20172871165241898
+          ],
+          "delta_logscore_vs_cross_only": -0.22108338242738104,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.30746587296322053,
+            -0.14655303017966037
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.11917650348241661,
+          "heldout_brier": 0.04515745749028667,
+          "delta_logscore_vs_weibull": 0.2767756312193405,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.1994309025180607,
+            0.3756879004034954
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.05569224879195946,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.028766069542247495,
+            0.08935719075694913
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.1748687522743761,
+          "heldout_brier": 0.07838225742566148,
+          "delta_logscore_vs_weibull": 0.22108338242738104,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.14543741692534695,
+            0.3148380181531672
+          ],
+          "delta_logscore_vs_own_only": -0.05569224879195946,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.08957769993065098,
+            -0.027579293781357095
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.12094249861368388,
+          "heldout_brier": 0.04456547812255378,
+          "delta_logscore_vs_weibull": 0.2750096360880731,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.19652602142011857,
+            0.36587228135425487
+          ],
+          "delta_logscore_vs_own_only": -0.001765995131267302,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.010942578232759093,
+            0.00673024875411076
+          ],
+          "delta_logscore_vs_cross_only": 0.05392625366069216,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.029489637058916225,
+            0.08098106072226119
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    },
+    "gpt_5_1_codex_max_inspect": {
+      "n_cells": 157,
+      "n_families": 69,
+      "n_splits": 200,
+      "n_bootstrap": 2000,
+      "cross_folds": 5,
+      "predictors": {
+        "weibull": {
+          "heldout_logloss_per_attempt": 0.3602015182893386,
+          "heldout_brier": 0.13134299351175235,
+          "delta_logscore_vs_weibull": 0.0,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_own_only": -0.22811606392208203,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.3256530506275006,
+            -0.15044206670992402
+          ],
+          "delta_logscore_vs_cross_only": -0.20633124211993317,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.3028289281944231,
+            -0.12459693899166668
+          ]
+        },
+        "own_only": {
+          "heldout_logloss_per_attempt": 0.13208545436725663,
+          "heldout_brier": 0.05138484386311717,
+          "delta_logscore_vs_weibull": 0.22811606392208203,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.1474477601837911,
+            0.3222122227347121
+          ],
+          "delta_logscore_vs_own_only": 0.0,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.0,
+            0.0
+          ],
+          "delta_logscore_vs_cross_only": 0.02178482180214881,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            -0.008363034781063016,
+            0.059535140791889
+          ]
+        },
+        "cross_only": {
+          "heldout_logloss_per_attempt": 0.15387027616940543,
+          "heldout_brier": 0.0600134625082874,
+          "delta_logscore_vs_weibull": 0.20633124211993317,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.12804312450288405,
+            0.299923735708899
+          ],
+          "delta_logscore_vs_own_only": -0.02178482180214881,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            -0.05856818510234833,
+            0.007823828359786535
+          ],
+          "delta_logscore_vs_cross_only": 0.0,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "own_plus_cross": {
+          "heldout_logloss_per_attempt": 0.11614823049596619,
+          "heldout_brier": 0.04770256356743633,
+          "delta_logscore_vs_weibull": 0.2440532877933724,
+          "delta_logscore_vs_weibull_cluster_ci": [
+            0.1635705759846055,
+            0.34160117431715614
+          ],
+          "delta_logscore_vs_own_only": 0.015937223871290446,
+          "delta_logscore_vs_own_only_cluster_ci": [
+            0.004605713568241587,
+            0.026973453850083602
+          ],
+          "delta_logscore_vs_cross_only": 0.03772204567343926,
+          "delta_logscore_vs_cross_only_cluster_ci": [
+            0.013517171855598172,
+            0.06946547934870732
+          ]
+        }
+      },
+      "optimizer_failures": {
+        "weibull_success": 0,
+        "own_eb_success": 0,
+        "cross_eb_success": 0
+      }
+    }
+  }
+}
